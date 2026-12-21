@@ -63,10 +63,29 @@ def _set_cookie(response: Response, token: str) -> None:
     )
 
 
+_LOOPBACK_HOSTS = {"127.0.0.1", "::1"}
+_LOOPBACK_NAMES = {"localhost", "127.0.0.1", "[::1]"}
+_FORWARDING_HEADERS = ("forwarded", "x-forwarded-for", "x-forwarded-host", "x-real-ip")
+
+
+def _direct_local_request(request: Request) -> bool:
+    """True only for a browser on this computer talking straight to the app: a loopback peer, a loopback
+    Host and no reverse-proxy headers. A proxy or a container network makes a remote visitor look local."""
+    peer = request.client.host if request.client else ""
+    host = (request.headers.get("host") or "").lower()
+    host_name = host.rsplit(":", 1)[0] if not host.endswith("]") else host
+    return (peer in _LOOPBACK_HOSTS and host_name in _LOOPBACK_NAMES
+            and not any(h in request.headers for h in _FORWARDING_HEADERS))
+
+
+def _setup_token_required(request: Request) -> bool:
+    return bool(get_settings().setup_token) or not _direct_local_request(request)
+
+
 @router.get("/setup-status")
-def setup_status(db: DB) -> dict:
+def setup_status(request: Request, db: DB) -> dict:
     count = db.scalar(select(func.count(User.id))) or 0
-    return {"needs_setup": count == 0, "setup_token_required": bool(get_settings().setup_token)}
+    return {"needs_setup": count == 0, "setup_token_required": _setup_token_required(request)}
 
 
 @router.post("/setup", response_model=UserOut)
@@ -74,7 +93,16 @@ def setup(body: SetupIn, request: Request, response: Response, db: DB) -> UserOu
     if db.scalar(select(func.count(User.id))):
         raise HTTPException(status.HTTP_409_CONFLICT, "Already set up")
     expected = get_settings().setup_token
-    if expected and not hmac.compare_digest(expected.get_secret_value(), body.setup_token or ""):
+    if expected is None or not expected.get_secret_value():
+        # No token configured: only someone at this computer may claim the owner account. Otherwise the first
+        # visitor of an exposed instance would own it.
+        if not _direct_local_request(request):
+            raise HTTPException(
+                status.HTTP_403_FORBIDDEN,
+                "Set SETUP_TOKEN in .env and restart to create the first account from another machine, "
+                "or open the dashboard on this computer at http://localhost:8000.",
+            )
+    elif not hmac.compare_digest(expected.get_secret_value(), body.setup_token or ""):
         raise HTTPException(status.HTTP_403_FORBIDDEN, "Invalid setup token")
     user = User(email=body.email.lower(), name=body.name, password_hash=hash_password(body.password), role="owner")
     db.add(user)

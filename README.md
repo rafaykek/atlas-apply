@@ -148,6 +148,10 @@ host. On Linux hosts, make `./data` writable for UID 10001 or add `user:` to the
 - Generated documents in `data/` are plain files. Keep FileVault on.
 - Job posts, web pages and emails are treated as untrusted input. They can't change agent instructions, and the
   models have no tools that send, submit or pay.
+- Links in job posts, pages and emails can only reach public internet addresses. Atlas Apply won't fetch or open
+  anything on this computer or your local network (`ALLOW_PRIVATE_NETWORK` turns this off, on purpose only).
+- Without `SETUP_TOKEN`, the first account can only be created from a browser on the same computer. Set the token
+  for Docker, a server or access through a reverse proxy.
 
 ## Project layout
 
