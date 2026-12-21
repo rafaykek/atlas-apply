@@ -1,0 +1,55 @@
+# Atlas Apply — API + worker + PostgreSQL.
+#   cp .env.example .env   (or run scripts/setup.sh) and set SECRET_KEY / ENCRYPTION_KEY
+#   docker compose up -d --build      → http://localhost:8000
+# Your master CV is read from ./data/candidate/master_cv_v1.pdf (bind-mounted; never baked into the image).
+name: atlas
+
+x-app: &app
+  build:
+    context: .
+    dockerfile: backend/Dockerfile
+  image: atlas:local
+  env_file:
+    - path: .env
+      required: false
+  environment:
+    DATABASE_URL: postgresql+psycopg://atlas:${POSTGRES_PASSWORD:-atlas-local-only}@postgres:5432/atlas
+    DATA_DIR: /data
+  volumes:
+    - ./data:/data
+  depends_on:
+    postgres:
+      condition: service_healthy
+  restart: unless-stopped
+
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: atlas
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-atlas-local-only}
+      POSTGRES_DB: atlas
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U atlas -d atlas"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+    # no published port: only the app containers can reach it
+
+  api:
+    <<: *app
+    ports:
+      - "127.0.0.1:8000:8000"   # bind to localhost; put a TLS reverse proxy in front for remote access
+
+  worker:
+    <<: *app
+    command: ["python", "-m", "app.worker"]
+    shm_size: "1gb"            # Chromium needs more than the 64 MB default
+    healthcheck:
+      disable: true
+
+volumes:
+  pgdata:

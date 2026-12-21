@@ -1,0 +1,50 @@
+# personal files: never publish (your CV, documents, anything in private/).
+# These match at ANY depth, so a CV dropped into docs/ or tests/ is still ignored.
+# The only document allowed in the repo is the fictional example CV used by tests.
+*.pdf
+!backend/tests/fixtures/example_cv.pdf
+*.docx
+*.doc
+*.odt
+*.rtf
+/private/
+# extra personal terms for scripts/check_public.py (home address, a hidden employer...): never publish
+/.privacy-terms
+*.local.*
+# secrets & local data
+.env
+.env.*
+!.env.example
+data/*
+!data/.gitkeep
+# safety net: key material, databases, dumps, browser sessions, logs
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.sql.gz
+*.log
+storage_state*.json
+cookies*.json
+# python
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+# node
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+# os
+.DS_Store
+# personal working notes kept on disk for local sessions, not published
+/BUILD_STATUS.md
+/TODO.md
