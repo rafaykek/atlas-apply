@@ -1,0 +1,67 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atlas-career"
+version = "0.1.0"
+description = "Atlas Apply: autonomous job discovery, application preparation and career pipeline automation"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn[standard]>=0.32",
+  "pydantic>=2.9",
+  "pydantic-settings>=2.6",
+  "sqlalchemy>=2.0.36",
+  "alembic>=1.14",
+  "psycopg[binary]>=3.2",
+  "httpx>=0.28",
+  "anthropic>=1.0",
+  "beautifulsoup4>=4.12",
+  "lxml>=5.3",
+  "feedparser>=6.0",
+  "python-dateutil>=2.9",
+  "rapidfuzz>=3.10",
+  "argon2-cffi>=23.1",
+  "cryptography>=43",
+  "pypdf>=5.1",
+  "playwright>=1.49",
+  "jinja2>=3.1",
+  "python-multipart>=0.0.18",
+  "dnspython>=2.7",
+  "python-docx>=1.1",
+  "markdown-it-py>=3.0",
+  "truststore>=0.10",
+  "email-validator>=2.2",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3",
+  "pytest-timeout>=2.3",
+  "respx>=0.21",
+  "ruff>=0.8",
+]
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.setuptools.package-data]
+app = ["data/*.json", "data/*.csv", "documents/templates/*", "prompts/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+timeout = 120
+markers = [
+  "live: hits real public job APIs over the network (deselect with -m 'not live')",
+  "browser: requires Playwright Chromium",
+]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501", "B008"]
