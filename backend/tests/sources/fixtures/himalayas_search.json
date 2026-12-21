@@ -1,0 +1,189 @@
+{
+ "comments": "Search results come 20 to a page. Pass ?page=2, ?page=3 and so on for more; there is no cursor on search. Cursor pagination (nextCursor) is only on /jobs/api, the browse feed. 13/03/2026: The API has been updated to include the companySlug field in the response.",
+ "updatedAt": 1796505622,
+ "offset": 0,
+ "limit": 20,
+ "totalCount": 395,
+ "jobs": [
+  {
+   "title": "IT Operations Engineer",
+   "excerpt": "IT Operations Engineer: Job Type: Full-time Location: Remote Job Summary: Join our team as a hands-on IT Operations Engineer, where you'll be pivotal in transforming internal technology operations.",
+   "companyName": "micro1",
+   "companySlug": "micro1",
+   "companyLogo": "https://cdn-images.himalayas.app/91oa56akgt3qjqc1nh3uoruub40c",
+   "employmentType": "Full Time",
+   "minSalary": 200000,
+   "maxSalary": 225000,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Mid-level"
+   ],
+   "currency": "USD",
+   "locationRestrictions": [],
+   "timezoneRestrictions": [
+    -11,
+    -10,
+    -9.5,
+    -9,
+    -8,
+    -7,
+    -6,
+    -5,
+    -4,
+    -3.5,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    3.5,
+    4,
+    4.5,
+    5,
+    5.5,
+    5.75,
+    6,
+    6.5,
+    7,
+    8,
+    8.75,
+    9,
+    9.5,
+    10,
+    10.5,
+    11,
+    12,
+    12.75,
+    13,
+    14
+   ],
+   "categories": [
+    "IT-Operations-Engineer",
+    "IT-Infrastructure-Operations-Engineer",
+    "IT-Operations-Engineering",
+    "Systems-Operations-Engineer",
+    "Operations-Engineer",
+    "Infrastructure-Engineer",
+    "Systems-Engineer"
+   ],
+   "parentCategories": [
+    "Developer",
+    "Operations"
+   ],
+   "description": "<h3>IT Operations Engineer: </h3><h3>Job Type: Full-time</h3><h3>Location: Remote</h3><h3>Job Summary: </h3><p>Join our team as a hands-on IT Operations Engineer, where you'll be pivotal in transforming internal technology operations. You'll play a core role in automating, scaling, and securing the IT landscape, ensuring every team member enjoys a seamless and productive digital experience.</p><h3>Key Responsibilities:</h3><h4>Identity, Access &amp; Automation</h4><ol>\n<li>Automate Onboarding &amp; Offboarding: Replace manual provisioning checklists with automated, end-to-end workflows (e.g., via Okta, Google Workspace, or custom scripting/iPaaS) to ensure immediate day-one access and airtight deprovisioning.</li>\n<li>SSO &amp; IdP Integrations: Implement and maintain Google IdP and SAML/O",
+   "pubDate": 1796505622,
+   "expiryDate": 1801689622,
+   "applicationLink": "https://himalayas.app/companies/micro1/jobs/it-operations-engineer?utm_source=api",
+   "guid": "https://himalayas.app/companies/micro1/jobs/it-operations-engineer"
+  },
+  {
+   "title": "Senior Software Engineer, Remote - Contract",
+   "excerpt": "Job Title: Senior Software Engineer Job Type: Contractor (~15 hrs a week) Location: Remote (Globally) Job Summary: In this role, you'll apply your expertise to help train next-generation AI systems.",
+   "companyName": "Xperteez Technology",
+   "companySlug": "xperteez-technology",
+   "companyLogo": "https://cdn-images.himalayas.app/m68vtboghdo71fvod2gepzj5tyf1",
+   "employmentType": "Contractor",
+   "minSalary": 80,
+   "maxSalary": 120,
+   "salaryPeriod": "hourly",
+   "seniority": [
+    "Senior"
+   ],
+   "currency": "USD",
+   "locationRestrictions": [],
+   "timezoneRestrictions": [
+    -11,
+    -10,
+    -9.5,
+    -9,
+    -8,
+    -7,
+    -6,
+    -5,
+    -4,
+    -3.5,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    3.5,
+    4,
+    4.5,
+    5,
+    5.5,
+    5.75,
+    6,
+    6.5,
+    7,
+    8,
+    8.75,
+    9,
+    9.5,
+    10,
+    10.5,
+    11,
+    12,
+    12.75,
+    13,
+    14
+   ],
+   "categories": [
+    "Software-Engineer",
+    "Backend-Engineer",
+    "DevOps-Engineer",
+    "Machine-Learning-Engineer"
+   ],
+   "parentCategories": [
+    "Developer",
+    "Data Science"
+   ],
+   "description": "<p><strong>Job Title:</strong> Senior Software Engineer</p><p><strong>Job Type:</strong> Contractor (~15 hrs a week)</p><p><strong>Location:</strong> Remote (Globally)</p><p><strong>Job Summary:</strong> In this role, you'll apply your expertise to help train next-generation AI systems. Your work will shape how models learn, reason, and perform through high-quality, real-world input. <strong>No prior experience in AI is required, your domain knowledge is what matters.</strong></p><p>As an expert you will be creating Reinforcement Learning Environments which test an AI model's ability to solve complex software engineering workflows. These workflows are similar in scope to common DevOps | CI/CD | Debugging workflows using common cli tools such as git, docker, gdb, asan, ffmpeg and many more.",
+   "pubDate": 1796485583,
+   "expiryDate": 1801669583,
+   "applicationLink": "https://himalayas.app/companies/xperteez-technology/jobs/senior-software-engineer-remote-contract-5064773955?utm_source=api",
+   "guid": "https://himalayas.app/companies/xperteez-technology/jobs/senior-software-engineer-remote-contract-5064773955"
+  },
+  {
+   "title": "Data Engineer",
+   "excerpt": "Data Engineer (Python, SQL, ETL, Airflow, Snowflake & BigQuery) – Remote Position Type: Full-Time, Remote Working Hours: U.",
+   "companyName": "Pavago",
+   "companySlug": "pavago",
+   "companyLogo": "https://cdn-images.himalayas.app/q1g70vrjd2dhofu56e7xj9wodx8e",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Mid-level"
+   ],
+   "currency": null,
+   "locationRestrictions": [
+    "Pakistan"
+   ],
+   "timezoneRestrictions": [
+    5
+   ],
+   "categories": [
+    "Data-Engineer",
+    "Analytics-Engineer",
+    "Data-Platform-Engineer",
+    "Data-Architect",
+    "ETL-Engineer"
+   ],
+   "parentCategories": [
+    "Data Science",
+    "Developer"
+   ],
+   "description": "<h3><strong>Data Engineer (Python, SQL, ETL, Airflow, Snowflake &amp; BigQuery) – Remote</strong></h3><p><strong>Position Type:</strong> Full-Time, Remote<br><strong>Working Hours:</strong> U.S. Business Hours</p><h3><strong>About the Role</strong></h3><p>At <a href=\"https://himalayas.app/companies/pavago\">Pavago</a>, one of our clients is hiring a highly technical <strong>Data Engineer</strong> to build, maintain, and optimize scalable data pipelines, cloud data infrastructure, and analytics-ready datasets.</p><p>You’ll be responsible for the systems that move, transform, validate, and organize data across the business — ensuring analysts, data scientists, engineering teams, and leadership have access to <strong>accurate, reliable, and timely data</strong>.</p><p>This is a hands-on engine",
+   "pubDate": 1796473558,
+   "expiryDate": 1801657557,
+   "applicationLink": "https://himalayas.app/companies/pavago/jobs/data-engineer-3733101894?utm_source=api",
+   "guid": "https://himalayas.app/companies/pavago/jobs/data-engineer-3733101894"
+  }
+ ]
+}

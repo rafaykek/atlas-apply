@@ -1,0 +1,130 @@
+{
+ "apiVersion": "2.4.1",
+ "documentationUrl": "https://jobi.cy/apidocs",
+ "unifiedEndpoint": "https://jobicy.com/api/jobs",
+ "friendlyNotice": "Thanks for using Jobicy API! Please ensure Jobicy is clearly credited with a direct link to the source, and all application buttons redirect to the original job URL provided in this feed. That’s all! You might be building something amazing, we wish you the best of luck!",
+ "jobCount": 20,
+ "lastUpdate": "2026-12-05T17:11:14+00:00",
+ "nextCursor": "AwAAAABrFK_qAAAAAGsTgAUAAAAAAAJsywLdYReLMIlnNcHnEovfWMhi-qEnddl3ku86rH8wP7EOM4JOENtBd30S1hwOJz2TzErfWYEOb4y34_fr9zwzFZ8",
+ "hasMore": true,
+ "appliedFilters": {
+  "count": 20,
+  "tag": "python"
+ },
+ "jobs": [
+  {
+   "id": 167589,
+   "url": "https://jobicy.com/jobs/167589-staff-applied-ai-researcher-agentic-search-2",
+   "jobSlug": "167589-staff-applied-ai-researcher-agentic-search-2",
+   "jobTitle": "Staff Applied AI Researcher (Agentic Search)",
+   "companySlug": "nebius",
+   "companyName": "Nebius",
+   "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/d90c0566-221.webp",
+   "jobIndustry": [
+    "Data Science & Analytics"
+   ],
+   "jobType": [
+    "Full-Time"
+   ],
+   "jobTypeSlugs": [
+    "full-time"
+   ],
+   "jobLevelSlugs": [
+    "senior"
+   ],
+   "jobGeo": "Europe",
+   "jobLevel": "Senior",
+   "jobExcerpt": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From&hellip;",
+   "jobDescription": "<p><strong>About <a href=\"https://jobicy.com/company/nebius\" target=\"_blank\" rel=\"noopener\">Nebius</a>:</strong></p>\n<p>Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.</p>\n<p>Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and ",
+   "pubDate": "2026-12-05T17:11:14+00:00",
+   "expiryDate": "2027-01-04T23:59:59+00:00"
+  },
+  {
+   "id": 167586,
+   "url": "https://jobicy.com/jobs/167586-software-engineer-in-hardware-infrastructure-observability-2",
+   "jobSlug": "167586-software-engineer-in-hardware-infrastructure-observability-2",
+   "jobTitle": "Software Engineer in Hardware Infrastructure Observability",
+   "companySlug": "nebius",
+   "companyName": "Nebius",
+   "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/06/d90c0566-221.webp",
+   "jobIndustry": [
+    "Software Engineering"
+   ],
+   "jobType": [
+    "Full-Time"
+   ],
+   "jobTypeSlugs": [
+    "full-time"
+   ],
+   "jobLevelSlugs": [
+    "senior"
+   ],
+   "jobGeo": "Europe",
+   "jobLevel": "Senior",
+   "jobExcerpt": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From&hellip;",
+   "jobDescription": "<p><strong>About <a href=\"https://jobicy.com/company/nebius\" target=\"_blank\" rel=\"noopener\">Nebius</a>:</strong></p>\n<p>Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure.</p>\n<p>Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and ",
+   "pubDate": "2026-12-05T17:10:36+00:00",
+   "expiryDate": "2027-01-04T23:59:59+00:00"
+  },
+  {
+   "id": 167581,
+   "url": "https://jobicy.com/jobs/167581-senior-rust-developer-2",
+   "jobSlug": "167581-senior-rust-developer-2",
+   "jobTitle": "Senior Rust Developer",
+   "companySlug": "workato",
+   "companyName": "Workato",
+   "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/12/11ad5f22ec83-221.webp",
+   "jobIndustry": [
+    "Software Engineering"
+   ],
+   "jobType": [
+    "Full-Time"
+   ],
+   "jobTypeSlugs": [
+    "full-time"
+   ],
+   "jobLevelSlugs": [
+    "senior"
+   ],
+   "jobGeo": "Germany",
+   "jobLevel": "Senior",
+   "jobExcerpt": "About Workato Workato is the leading Control and Execution Platform for Enterprise AI – the neutral platform enterprises trust to put AI to work across their business. Workato unifies data, applications, and processes into a single platform so AI can reliably orchestrate business processes in production at enterprise scale. Built on more than a decade&hellip;",
+   "jobDescription": "<h3><strong>About <a href=\"https://jobicy.com/company/workato\" target=\"_blank\" rel=\"noopener\">Workato</a></strong></h3>\n<p>Workato is the leading Control and Execution Platform for Enterprise AI – the neutral platform enterprises trust to put AI to work across their business. Workato unifies data, applications, and processes into a single platform so AI can reliably orchestrate business processes in production at enterprise scale. Built on more than a decade of running mission-critical processes for over half the Fortune 500 – including Nasdaq, Cisco, Vodafone, Atlassian, and Lucid Motors – Wo",
+   "pubDate": "2026-12-05T17:10:06+00:00",
+   "expiryDate": "2027-01-04T23:59:59+00:00"
+  },
+  {
+   "id": 167578,
+   "url": "https://jobicy.com/jobs/167578-senior-ict-technician",
+   "jobSlug": "167578-senior-ict-technician",
+   "jobTitle": "Senior ICT Technician",
+   "companySlug": "nabu-casa",
+   "companyName": "Nabu Casa",
+   "companyLogo": "https://jobicy.com/data/server-nyc0409/galaxy/mercury/2026/12/9386287853a3-221.webp",
+   "jobIndustry": [
+    "DevOps & Infrastructure"
+   ],
+   "jobType": [
+    "Full-Time"
+   ],
+   "jobTypeSlugs": [
+    "full-time"
+   ],
+   "jobLevelSlugs": [
+    "senior"
+   ],
+   "jobGeo": "Europe",
+   "jobLevel": "Senior",
+   "jobExcerpt": "About Nabu Casa Nabu Casa is the organisation behind Home Assistant, the world's largest free and open-source smart home platform used by over two million households. Nabu Casa was established in 2018 by the founders and core contributors of Home Assistant, with the intent of making the project sustainable and to prevent burnout. Our guiding&hellip;",
+   "jobDescription": "<p><strong>About <a href=\"https://jobicy.com/company/nabu-casa\" target=\"_blank\" rel=\"noopener\">Nabu Casa</a></strong></p>\n\n<p><a href=\"https://www.nabucasa.com\" rel=\"nofollow ugc noopener\" target=\"_blank\"><u>Nabu Casa</u></a> is the organisation behind <a href=\"https://www.home-assistant.io\" rel=\"nofollow ugc noopener\" target=\"_blank\"><u>Home Assistant</u></a>, the world's largest free and open-so",
+   "pubDate": "2026-12-05T17:09:55+00:00",
+   "expiryDate": "2027-01-04T23:59:59+00:00",
+   "salaryMin": 42200,
+   "salaryMax": 80300,
+   "salaryCurrency": "EUR",
+   "salaryPeriod": "yearly"
+  }
+ ],
+ "statusCode": 200,
+ "success": true
+}

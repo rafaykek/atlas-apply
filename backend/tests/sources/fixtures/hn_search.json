@@ -1,0 +1,54 @@
+{
+ "exhaustive": {
+  "nbHits": true,
+  "typo": true
+ },
+ "exhaustiveNbHits": true,
+ "exhaustiveTypo": true,
+ "hits": [
+  {
+   "objectID": "50716606",
+   "title": "Ask HN: Who is hiring? (December 2026)",
+   "created_at": "2026-12-01T16:01:40Z",
+   "author": "whoishiring",
+   "num_comments": 280
+  },
+  {
+   "objectID": "50716605",
+   "title": "Ask HN: Who wants to be hired? (December 2026)",
+   "created_at": "2026-12-01T16:01:40Z",
+   "author": "whoishiring",
+   "num_comments": 650
+  },
+  {
+   "objectID": "50338728",
+   "title": "Ask HN: Who is hiring? (November 2026)",
+   "created_at": "2026-11-02T16:01:37Z",
+   "author": "whoishiring",
+   "num_comments": 374
+  }
+ ],
+ "hitsPerPage": 10,
+ "nbHits": 516,
+ "nbPages": 52,
+ "page": 0,
+ "params": "tags=story%2Cauthor_whoishiring&hitsPerPage=10&advancedSyntax=true&analyticsTags=backend",
+ "processingTimeMS": 2,
+ "processingTimingsMS": {
+  "_request": {
+   "roundTrip": 25
+  },
+  "afterFetch": {
+   "format": {
+    "highlighting": 1,
+    "total": 2
+   }
+  },
+  "fetch": {
+   "total": 1
+  },
+  "total": 2
+ },
+ "query": "",
+ "serverTimeMS": 5
+}

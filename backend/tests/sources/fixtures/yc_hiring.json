@@ -1,0 +1,188 @@
+[
+ {
+  "id": 493,
+  "name": "RADAR",
+  "slug": "radar",
+  "former_names": [
+   "Skip",
+   "Automaton",
+   "NoQ"
+  ],
+  "small_logo_thumb_url": "/company/thumb/missing.png",
+  "website": "https://goradar.com",
+  "all_locations": "New York City, NY, USA",
+  "long_description": "RADAR is an RF Sensing platform built to automate and augment retail store processes. Our technology offers unprecedented speed and location accuracy, which allows stores to:\r\n\r\n1) Manage inventory ef",
+  "one_liner": "RADAR is building technology to completely transform the in-store\u2026",
+  "team_size": 120,
+  "industry": "B2B",
+  "subindustry": "B2B -> Retail",
+  "launched_at": 1354492792,
+  "tags": [
+   "Retail Tech",
+   "AI"
+  ],
+  "tags_highlighted": [],
+  "top_company": false,
+  "isHiring": true,
+  "nonprofit": false,
+  "batch": "Winter 2013",
+  "status": "Active",
+  "industries": [
+   "B2B",
+   "Retail"
+  ],
+  "regions": [
+   "United States of America",
+   "America / Canada",
+   "Remote",
+   "Partly Remote"
+  ],
+  "stage": "Early",
+  "partners": "Unspecified",
+  "app_video_public": false,
+  "demo_day_video_public": false,
+  "app_answers": null,
+  "question_answers": false,
+  "url": "https://www.ycombinator.com/companies/radar",
+  "api": "https://yc-oss.github.io/api/batches/winter-2013/radar.json"
+ },
+ {
+  "id": 662,
+  "name": "Checkr",
+  "slug": "checkr",
+  "former_names": [],
+  "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/211825b572def7bbe7c182d84f166129bc978b6b.png",
+  "website": "http://www.checkr.com",
+  "all_locations": "San Francisco, CA, USA",
+  "long_description": "Checkr builds people infrastructure for the future of work. And we believe everyone should have a fair chance to work. That's why we've designed a faster\u2014and fairer\u2014way to screen job seekers. For more",
+  "one_liner": "People infrastructure for the future of work",
+  "team_size": 800,
+  "industry": "B2B",
+  "subindustry": "B2B -> Human Resources",
+  "launched_at": 1398907661,
+  "tags": [
+   "Compliance",
+   "HR Tech",
+   "API",
+   "Enterprise Software",
+   "AI"
+  ],
+  "tags_highlighted": [],
+  "top_company": true,
+  "isHiring": true,
+  "nonprofit": false,
+  "batch": "Summer 2014",
+  "status": "Active",
+  "industries": [
+   "B2B",
+   "Human Resources"
+  ],
+  "regions": [
+   "United States of America",
+   "America / Canada",
+   "Remote",
+   "Partly Remote"
+  ],
+  "stage": "Growth",
+  "partners": "Unspecified",
+  "app_video_public": false,
+  "demo_day_video_public": false,
+  "app_answers": null,
+  "question_answers": true,
+  "url": "https://www.ycombinator.com/companies/checkr",
+  "api": "https://yc-oss.github.io/api/batches/summer-2014/checkr.json"
+ },
+ {
+  "id": 740,
+  "name": "Qventus",
+  "slug": "qventus",
+  "former_names": [
+   "AnalyticsMD"
+  ],
+  "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/237429c2d0d453b8fc4d2eb5cfc27be2c538634a.png",
+  "website": "http://qventus.com",
+  "all_locations": "San Francisco, CA, USA; Remote",
+  "long_description": "Qventus\u2019 mission is to simplify how healthcare operates so it just works \u2014 for everyone. \r\n\r\nThe company offers an AI-based software platform that helps hospital teams make better operational decision",
+  "one_liner": "We automate operations for hospitals and health systems",
+  "team_size": 230,
+  "industry": "Healthcare",
+  "subindustry": "Healthcare -> Healthcare IT",
+  "launched_at": 1415700034,
+  "tags": [
+   "SaaS",
+   "Digital Health",
+   "Healthcare",
+   "AI"
+  ],
+  "tags_highlighted": [],
+  "top_company": false,
+  "isHiring": true,
+  "nonprofit": false,
+  "batch": "Winter 2015",
+  "status": "Active",
+  "industries": [
+   "Healthcare",
+   "Healthcare IT"
+  ],
+  "regions": [
+   "United States of America",
+   "America / Canada",
+   "Remote",
+   "Fully Remote"
+  ],
+  "stage": "Growth",
+  "partners": "Unspecified",
+  "app_video_public": false,
+  "demo_day_video_public": false,
+  "app_answers": null,
+  "question_answers": false,
+  "url": "https://www.ycombinator.com/companies/qventus",
+  "api": "https://yc-oss.github.io/api/batches/winter-2015/qventus.json"
+ },
+ {
+  "id": 5,
+  "name": "CircuitHub",
+  "slug": "circuithub",
+  "former_names": [],
+  "small_logo_thumb_url": "https://bookface-images.s3.amazonaws.com/small_logos/5967d06c7b101af8570dc47b6eea5cd8567dd32b.png",
+  "website": "https://circuithub.com",
+  "all_locations": "London, England, United Kingdom",
+  "long_description": "CircuitHub offers on-demand electronics manufacturing powered by our factory-scale robotics platform, The Grid. This platform delivers a 10x improvement in the speed and cost of small-batch electronic",
+  "one_liner": "On-Demand Electronics Manufacturing",
+  "team_size": 58,
+  "industry": "Industrials",
+  "subindustry": "Industrials -> Manufacturing and Robotics",
+  "launched_at": 1322045523,
+  "tags": [
+   "Hard Tech",
+   "Hardware",
+   "Robotics",
+   "Manufacturing",
+   "Automation"
+  ],
+  "tags_highlighted": [],
+  "top_company": false,
+  "isHiring": true,
+  "nonprofit": false,
+  "batch": "Winter 2012",
+  "status": "Active",
+  "industries": [
+   "Industrials",
+   "Manufacturing and Robotics"
+  ],
+  "regions": [
+   "United Kingdom",
+   "Europe",
+   "Remote",
+   "Partly Remote"
+  ],
+  "stage": "Early",
+  "partners": "Unspecified",
+  "app_video_public": false,
+  "demo_day_video_public": false,
+  "app_answers": null,
+  "question_answers": false,
+  "url": "https://www.ycombinator.com/companies/circuithub",
+  "api": "https://yc-oss.github.io/api/batches/winter-2012/circuithub.json"
+ }
+]

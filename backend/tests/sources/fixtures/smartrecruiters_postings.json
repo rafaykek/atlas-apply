@@ -1,0 +1,325 @@
+{
+ "offset": 0,
+ "limit": 100,
+ "totalFound": 3,
+ "content": [
+  {
+   "id": "744000165391099",
+   "name": "Sr Planning Analyst Partner Revenue Global",
+   "uuid": "66818a85-e04d-4d53-acd0-f9a74ff8e382",
+   "jobAdId": "934c9f2b-9c4a-4382-a1ef-b191f2c63181",
+   "defaultJobAd": true,
+   "refNumber": "JR0088566",
+   "company": {
+    "identifier": "DeliveryHero",
+    "name": "Delivery Hero"
+   },
+   "releasedDate": "2026-12-05T16:51:28.063Z",
+   "location": {
+    "city": "Barcelona",
+    "country": "es",
+    "remote": false,
+    "hybrid": false,
+    "fullLocation": "Barcelona, , Spain"
+   },
+   "industry": {
+    "id": "internet",
+    "label": "Internet"
+   },
+   "department": {},
+   "function": {
+    "id": "strategy_planning",
+    "label": "Strategy/Planning"
+   },
+   "typeOfEmployment": {
+    "id": "permanent",
+    "label": "Full-time"
+   },
+   "experienceLevel": {
+    "id": "mid_senior_level",
+    "label": "Mid-Senior Level"
+   },
+   "customField": [
+    {
+     "fieldId": "6564ae9ddd552072c3a97453",
+     "fieldLabel": "Time Type",
+     "valueId": "421938a4e1d40118e396324490147300",
+     "valueLabel": "Full time"
+    },
+    {
+     "fieldId": "655ce69d695b8c5663cf1f55",
+     "fieldLabel": "Brands",
+     "valueId": "Glovo",
+     "valueLabel": "Glovo"
+    },
+    {
+     "fieldId": "6564ad6b1cf48c421e22419d",
+     "fieldLabel": "Job Family",
+     "valueId": "8e75396823f6015c7c3912a3da01afe1",
+     "valueLabel": "Business Excellence"
+    },
+    {
+     "fieldId": "6564ad3fee5f2f5b84045448",
+     "fieldLabel": "Job Family Group",
+     "valueId": "75439315e97510004b59af0612e20000",
+     "valueLabel": "Business"
+    },
+    {
+     "fieldId": "6564aa853d74d30a33089d2a",
+     "fieldLabel": "Supervisory Organization",
+     "valueId": "1924780951e41001dfc4be3b263d0000",
+     "valueLabel": "Commercial - Partner Monetization - HIE96735"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "es",
+     "valueLabel": "Spain"
+    },
+    {
+     "fieldId": "6564ad09560ccd2ba9e90d24",
+     "fieldLabel": "Management Level",
+     "valueId": "ef2e8d3982de01df9ed10f45d2163700",
+     "valueLabel": "IC2"
+    },
+    {
+     "fieldId": "6564ae71dd552072c3a97452",
+     "fieldLabel": "Worker Sub-Type",
+     "valueId": "ef2e8d3982de0123e1696445d2164400",
+     "valueLabel": "Permanent"
+    },
+    {
+     "fieldId": "6564abc0d641ff6fc90ebd6d",
+     "fieldLabel": "Primary Location",
+     "valueId": "5abc96616cc11000ae713ac737c70000",
+     "valueLabel": "Barcelona - Yellow Park"
+    },
+    {
+     "fieldId": "6564ada8e5ee8c3d9bec3405",
+     "fieldLabel": "Job Profile",
+     "valueId": "a2e7316c822c100094577c5c3b5d0000",
+     "valueLabel": "Business Project Management - IC2"
+    }
+   ],
+   "visibility": "PUBLIC",
+   "ref": "https://api.smartrecruiters.com/v1/companies/DeliveryHero/postings/744000165391099",
+   "language": {
+    "code": "en",
+    "label": "English",
+    "labelNative": "English (US)"
+   }
+  },
+  {
+   "id": "744000165389690",
+   "name": "Senior Accountant",
+   "uuid": "c4375e5c-bdad-4f1f-a0c3-8048ec30d9ad",
+   "jobAdId": "4825cf43-0101-482a-81a5-d98368eff94c",
+   "defaultJobAd": true,
+   "refNumber": "JR0089204",
+   "company": {
+    "identifier": "DeliveryHero",
+    "name": "Delivery Hero"
+   },
+   "releasedDate": "2026-12-05T16:19:17.509Z",
+   "location": {
+    "city": "Barcelona",
+    "country": "es",
+    "remote": false,
+    "hybrid": false,
+    "fullLocation": "Barcelona, , Spain"
+   },
+   "industry": {
+    "id": "internet",
+    "label": "Internet"
+   },
+   "department": {},
+   "function": {
+    "id": "finance",
+    "label": "Finance"
+   },
+   "typeOfEmployment": {
+    "id": "permanent",
+    "label": "Full-time"
+   },
+   "experienceLevel": {
+    "id": "mid_senior_level",
+    "label": "Mid-Senior Level"
+   },
+   "customField": [
+    {
+     "fieldId": "6564ae9ddd552072c3a97453",
+     "fieldLabel": "Time Type",
+     "valueId": "421938a4e1d40118e396324490147300",
+     "valueLabel": "Full time"
+    },
+    {
+     "fieldId": "655ce69d695b8c5663cf1f55",
+     "fieldLabel": "Brands",
+     "valueId": "Glovo",
+     "valueLabel": "Glovo"
+    },
+    {
+     "fieldId": "6564ad6b1cf48c421e22419d",
+     "fieldLabel": "Job Family",
+     "valueId": "b475b918a29901ea0fef57344e015e05",
+     "valueLabel": "Accounting"
+    },
+    {
+     "fieldId": "6564ad3fee5f2f5b84045448",
+     "fieldLabel": "Job Family Group",
+     "valueId": "ef2e8d3982de0154ceac3dccd1160d00",
+     "valueLabel": "Finance"
+    },
+    {
+     "fieldId": "6564aa853d74d30a33089d2a",
+     "fieldLabel": "Supervisory Organization",
+     "valueId": "c55203002a0e1000f3ad4625a2860000",
+     "valueLabel": "Finance - Accounting & Reporting - R2R - HIE17549"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "es",
+     "valueLabel": "Spain"
+    },
+    {
+     "fieldId": "6564ad09560ccd2ba9e90d24",
+     "fieldLabel": "Management Level",
+     "valueId": "ef2e8d3982de01df9ed10f45d2163700",
+     "valueLabel": "IC2"
+    },
+    {
+     "fieldId": "6564ae71dd552072c3a97452",
+     "fieldLabel": "Worker Sub-Type",
+     "valueId": "ef2e8d3982de0123e1696445d2164400",
+     "valueLabel": "Permanent"
+    },
+    {
+     "fieldId": "6564abc0d641ff6fc90ebd6d",
+     "fieldLabel": "Primary Location",
+     "valueId": "5abc96616cc11000ae713ac737c70000",
+     "valueLabel": "Barcelona - Yellow Park"
+    },
+    {
+     "fieldId": "6564ada8e5ee8c3d9bec3405",
+     "fieldLabel": "Job Profile",
+     "valueId": "a2e7316c822c100094677a2fe3ef0000",
+     "valueLabel": "Accounting - IC2"
+    }
+   ],
+   "visibility": "PUBLIC",
+   "ref": "https://api.smartrecruiters.com/v1/companies/DeliveryHero/postings/744000165389690",
+   "language": {
+    "code": "en",
+    "label": "English",
+    "labelNative": "English (US)"
+   }
+  },
+  {
+   "id": "744000165370739",
+   "name": "Head, Dmart Commercial",
+   "uuid": "8842cf6b-633f-4f3a-9df4-9dc8312567fb",
+   "jobAdId": "9f54a7cf-5c6e-4eda-b653-5de31bb3cffc",
+   "defaultJobAd": true,
+   "refNumber": "JR0089884",
+   "company": {
+    "identifier": "DeliveryHero",
+    "name": "Delivery Hero"
+   },
+   "releasedDate": "2026-12-05T03:24:59.978Z",
+   "location": {
+    "city": "Bangsar South",
+    "country": "my",
+    "remote": false,
+    "hybrid": false,
+    "fullLocation": "Bangsar South, , Malaysia"
+   },
+   "industry": {
+    "id": "internet",
+    "label": "Internet"
+   },
+   "department": {},
+   "function": {
+    "id": "sales",
+    "label": "Sales"
+   },
+   "typeOfEmployment": {
+    "id": "permanent",
+    "label": "Full-time"
+   },
+   "experienceLevel": {
+    "id": "mid_senior_level",
+    "label": "Mid-Senior Level"
+   },
+   "customField": [
+    {
+     "fieldId": "6564ae9ddd552072c3a97453",
+     "fieldLabel": "Time Type",
+     "valueId": "421938a4e1d40118e396324490147300",
+     "valueLabel": "Full time"
+    },
+    {
+     "fieldId": "655ce69d695b8c5663cf1f55",
+     "fieldLabel": "Brands",
+     "valueId": "foodpanda",
+     "valueLabel": "foodpanda"
+    },
+    {
+     "fieldId": "6564ad6b1cf48c421e22419d",
+     "fieldLabel": "Job Family",
+     "valueId": "75439315e9751000914c03e872460000",
+     "valueLabel": "Sales & Business Development"
+    },
+    {
+     "fieldId": "6564ad3fee5f2f5b84045448",
+     "fieldLabel": "Job Family Group",
+     "valueId": "75439315e97510004b9c1be43b920000",
+     "valueLabel": "Sales"
+    },
+    {
+     "fieldId": "6564aa853d74d30a33089d2a",
+     "fieldLabel": "Supervisory Organization",
+     "valueId": "4c668d2946441000f7febc1a8e600000",
+     "valueLabel": "Retail - Qcommerce - FPMY - HIE16930"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "my",
+     "valueLabel": "Malaysia"
+    },
+    {
+     "fieldId": "6564ad09560ccd2ba9e90d24",
+     "fieldLabel": "Management Level",
+     "valueId": "ef2e8d3982de01107cabc544d2162b00",
+     "valueLabel": "M2"
+    },
+    {
+     "fieldId": "6564ae71dd552072c3a97452",
+     "fieldLabel": "Worker Sub-Type",
+     "valueId": "ef2e8d3982de0123e1696445d2164400",
+     "valueLabel": "Permanent"
+    },
+    {
+     "fieldId": "6564abc0d641ff6fc90ebd6d",
+     "fieldLabel": "Primary Location",
+     "valueId": "427a67b3db92013b0114208e93016b84",
+     "valueLabel": "Kuala Lumpur - Bangsar South"
+    },
+    {
+     "fieldId": "6564ada8e5ee8c3d9bec3405",
+     "fieldLabel": "Job Profile",
+     "valueId": "a2e7316c822c1000949e597e29530000",
+     "valueLabel": "Sales Generalist - M2"
+    }
+   ],
+   "visibility": "PUBLIC",
+   "ref": "https://api.smartrecruiters.com/v1/companies/DeliveryHero/postings/744000165370739",
+   "language": {
+    "code": "en",
+    "label": "English",
+    "labelNative": "English (US)"
+   }
+  }
+ ]
+}

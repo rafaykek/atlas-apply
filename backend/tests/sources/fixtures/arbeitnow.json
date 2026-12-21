@@ -1,0 +1,68 @@
+{
+ "data": [
+  {
+   "slug": "staff-go-backend-developer-hamburg-77838",
+   "company_name": "adjoe",
+   "title": "Staff Go Backend Developer (f/m/d)",
+   "description": "<p style=\"min-height:1.5em\">adjoe builds the technologies behind mobile apps growth and monetization. With our core product Playtime Arcade, we've become the global leader in rewarded advertising, an ad unit built on a simple premise: users earn real in-app rewards for engaging with new apps. The result is one of the most effective value exchanges in adtech, connecting advertisers and publishers with over 770 million users annually.</p><div style=\"min-height:1.2em;margin-top:0px;margin-bottom:0px\"> </div><p style=\"min-height:1.5em\"><strong>Architecting the sub-millisecond decision engine that powers 200 million daily ad interactions</strong></p><div style=\"min-height:1.2em;margin-top:0px;mar",
+   "remote": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/adjoe/staff-go-backend-developer-hamburg-77838",
+   "tags": [
+    "adjoe"
+   ],
+   "job_types": [
+    "Full Time"
+   ],
+   "location": "Hamburg",
+   "created_at": 1796431217
+  },
+  {
+   "slug": "applied-ai-engineer-digital-natives-munich-469558",
+   "company_name": "OpenAI",
+   "title": "Applied AI Engineer, Digital Natives",
+   "description": "<p style=\"min-height:1.5em\"><strong>About the Team</strong></p><p style=\"min-height:1.5em\">OpenAI’s Applied AI Engineering team helps organizations turn frontier AI capabilities into safe, reliable, and high-impact production systems. We work with customer executives, product and engineering teams, security leaders, and transformation teams to identify valuable opportunities, accelerate technical implementation, and scale what works.</p><p style=\"min-height:1.5em\">Production-ready deployments are defined by complexity rather than any one industry: existing architectures, diverse data environments, security and governance requirements, multiple stakeholder groups, and organization-wide change",
+   "remote": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/openai/applied-ai-engineer-digital-natives-munich-469558",
+   "tags": [
+    "Go To Market"
+   ],
+   "job_types": [
+    "Full Time"
+   ],
+   "location": "Munich, Germany",
+   "created_at": 1796398815
+  },
+  {
+   "slug": "product-marketing-manager-berlin-29884",
+   "company_name": "Peec AI",
+   "title": "Product Marketing Manager",
+   "description": "<h3>About Peec AI</h3><p style=\"min-height:1.5em\">AI search is changing how brands are discovered and chosen. People now ask ChatGPT, Gemini, Claude and Google’s AI answers what they used to search for, and AI assistants increasingly shape the journey from discovery to purchase. Winning customers no",
+   "remote": false,
+   "url": "https://www.arbeitnow.com/jobs/companies/peec-ai/product-marketing-manager-berlin-29884",
+   "tags": [
+    "Growth"
+   ],
+   "job_types": [
+    "Full Time"
+   ],
+   "location": "Berlin",
+   "created_at": 1796485214
+  }
+ ],
+ "links": {
+  "first": "https://www.arbeitnow.com/api/job-board-api?visa_sponsorship=true&page=1",
+  "last": null,
+  "prev": null,
+  "next": "https://www.arbeitnow.com/api/job-board-api?visa_sponsorship=true&page=2"
+ },
+ "meta": {
+  "current_page": 1,
+  "current_page_url": "https://www.arbeitnow.com/api/job-board-api?visa_sponsorship=true&page=1",
+  "from": 1,
+  "path": "https://www.arbeitnow.com/api/job-board-api",
+  "per_page": 295,
+  "to": 295,
+  "terms": "This is a free public API for jobs, please do not abuse. I would appreciate linking back to the site. By using the API, you agree to the terms of service present on Arbeitnow.com. For commercial use, please get in touch and propose a monthly fee in €. In general, donations are welcome: https://paypal.me/adithyasri",
+  "info": "Jobs are updated every hour and order by the `created_at` timestamp. Use `?page=` to paginate. Read more information here: https://www.arbeitnow.com/blog/job-board-api"
+ }
+}

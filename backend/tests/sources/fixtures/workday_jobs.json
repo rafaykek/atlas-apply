@@ -1,0 +1,33 @@
+{
+ "total": 553,
+ "jobPostings": [
+  {
+   "title": "Machine Learning Engineer - Humanoid Robotics",
+   "externalPath": "/job/China-Shanghai/Machine-Learning-Engineer---Humanoid-Robotics_JR2016809",
+   "locationsText": "China, Shanghai",
+   "postedOn": "Posted 30+ Days Ago",
+   "bulletFields": [
+    "JR2016809"
+   ]
+  },
+  {
+   "title": "Machine Learning Engineer - Humanoid Robotics",
+   "externalPath": "/job/China-Shanghai/Machine-Learning-Engineer---Humanoid-Robotics_JR2031014",
+   "locationsText": "China, Shanghai",
+   "postedOn": "Posted 2 Days Ago",
+   "bulletFields": [
+    "JR2031014"
+   ]
+  },
+  {
+   "title": "Senior Software Engineer, Machine Learning Safety",
+   "externalPath": "/job/US-CA-Santa-Clara/Senior-Software-Engineer--Machine-Learning-Safety_JR2023004",
+   "locationsText": "US, CA, Santa Clara",
+   "postedOn": "Posted 10 Days Ago",
+   "bulletFields": [
+    "JR2023004"
+   ]
+  }
+ ],
+ "userAuthenticated": false
+}

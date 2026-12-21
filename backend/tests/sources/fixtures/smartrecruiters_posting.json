@@ -1,0 +1,133 @@
+{
+ "id": "744000165391099",
+ "name": "Sr Planning Analyst Partner Revenue Global",
+ "uuid": "66818a85-e04d-4d53-acd0-f9a74ff8e382",
+ "jobId": "7539069c-e7a8-491d-afb1-53f7cd8f0f5c",
+ "jobAdId": "934c9f2b-9c4a-4382-a1ef-b191f2c63181",
+ "defaultJobAd": true,
+ "refNumber": "JR0088566",
+ "company": {
+  "name": "Delivery Hero",
+  "identifier": "DeliveryHero"
+ },
+ "location": {
+  "city": "Barcelona",
+  "country": "es",
+  "remote": false,
+  "hybrid": false,
+  "fullLocation": "Barcelona, , Spain"
+ },
+ "customField": [
+  {
+   "fieldId": "6564ad3fee5f2f5b84045448",
+   "fieldLabel": "Job Family Group",
+   "valueId": "75439315e97510004b59af0612e20000",
+   "valueLabel": "Business"
+  },
+  {
+   "fieldId": "6564ae9ddd552072c3a97453",
+   "fieldLabel": "Time Type",
+   "valueId": "421938a4e1d40118e396324490147300",
+   "valueLabel": "Full time"
+  },
+  {
+   "fieldId": "6564aa853d74d30a33089d2a",
+   "fieldLabel": "Supervisory Organization",
+   "valueId": "1924780951e41001dfc4be3b263d0000",
+   "valueLabel": "Commercial - Partner Monetization - HIE96735"
+  },
+  {
+   "fieldId": "COUNTRY",
+   "fieldLabel": "Country/Region",
+   "valueId": "es",
+   "valueLabel": "Spain"
+  },
+  {
+   "fieldId": "6564ad09560ccd2ba9e90d24",
+   "fieldLabel": "Management Level",
+   "valueId": "ef2e8d3982de01df9ed10f45d2163700",
+   "valueLabel": "IC2"
+  },
+  {
+   "fieldId": "6564ae71dd552072c3a97452",
+   "fieldLabel": "Worker Sub-Type",
+   "valueId": "ef2e8d3982de0123e1696445d2164400",
+   "valueLabel": "Permanent"
+  },
+  {
+   "fieldId": "655ce69d695b8c5663cf1f55",
+   "fieldLabel": "Brands",
+   "valueId": "Glovo",
+   "valueLabel": "Glovo"
+  },
+  {
+   "fieldId": "6564ad6b1cf48c421e22419d",
+   "fieldLabel": "Job Family",
+   "valueId": "8e75396823f6015c7c3912a3da01afe1",
+   "valueLabel": "Business Excellence"
+  },
+  {
+   "fieldId": "6564abc0d641ff6fc90ebd6d",
+   "fieldLabel": "Primary Location",
+   "valueId": "5abc96616cc11000ae713ac737c70000",
+   "valueLabel": "Barcelona - Yellow Park"
+  },
+  {
+   "fieldId": "6564ada8e5ee8c3d9bec3405",
+   "fieldLabel": "Job Profile",
+   "valueId": "a2e7316c822c100094577c5c3b5d0000",
+   "valueLabel": "Business Project Management - IC2"
+  }
+ ],
+ "releasedDate": "2026-12-05T16:51:28.063Z",
+ "creator": {
+  "name": "",
+  "avatarUrl": ""
+ },
+ "postingUrl": "https://jobs.smartrecruiters.com/DeliveryHero/744000165391099-sr-planning-analyst-partner-revenue-global",
+ "applyUrl": "https://jobs.smartrecruiters.com/DeliveryHero/744000165391099-sr-planning-analyst-partner-revenue-global?oga=true",
+ "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/DeliveryHero/publication/66818a85-e04d-4d53-acd0-f9a74ff8e382?dcr_ci=DeliveryHero",
+ "jobAd": {
+  "sections": {
+   "companyDescription": {
+    "title": "Company Description",
+    "text": "<p>Glovo is part of the Delivery Hero Group, the world’s pioneering local delivery platform, our mission is to deliver an amazing experience—fast, easy, and to your door. We operate in around 65 countries worldwide. Headquartered in Berlin, Germany. Delivery Hero has been listed on the Frankfurt Stock Exchange since 2017 and is part of the MDAX stock market index.</p>"
+   },
+   "jobDescription": {
+    "title": "Job Description",
+    "text": "<p>Job Ref ID:&#xa0;JR0088566</p><p><strong>Your mission</strong></p><p>As Sr Planning Analyst Partner Revenue, you will co-own with the Planning Lead the revenue planning of Glovo's monetisation streams, with end-to-end ownership of Promotions: the promotional budget Glovo invests in partners and the Prime order vendor fee. You will build the models and forecasts that set the targets, then make sure every market is aligned with them and delivers. Over the next 12–18 months you will turn promotions into an optimised, measurable investment, keep the business plan in Anaplan (Glovo planning soft"
+   },
+   "qualifications": {
+    "title": "Qualifications",
+    "text": "<p><strong>What you will bring to the ride</strong></p><p><strong>Must have</strong></p><ul><li><p>3–4 years of experience in data analysis for financial planning, revenue or cost optimisation, or strategic business development (FP&amp;A, revenue planning, commercial finance or consulting).</p></li><li><p>Proven experience building forecasting and business plan models with scenarios and variance analysis.</p></li><li><p>Strong negotiation and stakeholder management skills, comfortable holding the bar with senior local stakeholders.</p></li><li><p>Strong SQL or spreadsheet modelling skills.</p>"
+   },
+   "additionalInformation": {
+    "title": "Additional Information",
+    "text": "<p><strong>We believe driven talent deserves:</strong></p><ul><li>🌟 An enticing equity plan that lets you own a piece of the action.</li><li>💪 Top-notch private health insurance to keep you at your peak.</li><li>🍔 Monthly Glovo credit to satisfy your cravings!</li><li>💳 Discounts on transportation, food, and even kindergarten expenses.</li><li>🏊 Discounted gym memberships to keep you energized.</li><li>🏖️ Extra time off, the freedom to work from home two days a week, and the opportunity to work from anywhere for up to three weeks a year!</li><li>👪 Enhanced parental leave, and office-based nurs"
+   }
+  }
+ },
+ "active": true,
+ "visibility": "PUBLIC",
+ "industry": {
+  "id": "internet",
+  "label": "Internet"
+ },
+ "function": {
+  "id": "strategy_planning",
+  "label": "Strategy/Planning"
+ },
+ "experienceLevel": {
+  "id": "mid_senior_level",
+  "label": "Mid-Senior Level"
+ },
+ "typeOfEmployment": {
+  "id": "permanent",
+  "label": "Full-time"
+ },
+ "language": {
+  "code": "en",
+  "label": "English",
+  "labelNative": "English (US)"
+ }
+}

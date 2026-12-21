@@ -1,0 +1,96 @@
+{
+ "author": "whoishiring",
+ "children": [
+  {
+   "id": 50716612,
+   "author": "hn_user_1",
+   "created_at": "2026-12-01T16:02:00.000Z",
+   "created_at_i": 1796140920,
+   "text": "Tasig | Founding engineer, as an owner | REMOTE (US; East Coast time preferred) | Starting when our first funding closes, likely 2027<p>AI agent launching in small-business financing. One founder (me), a working proof of concept, pre-revenue and pre-funding. I&#x27;m looking for two engineers to build it with me as owners: cash pay below market, the gap driving your ownership, under a formula-based ownership model. Not stock options.<p><a href=\"https:&#x2F;&#x2F;tasig.ai\" rel=\"nofollow\">https:&#x2F;&#x2F;tasig.ai</a> shows our agent&#x27;s first job: sales in small-business lending, written for the lenders and brokers who&#x27;d buy it. The agent is designed for a broad class of jobs; this is the first we&#x27;re building it to do end to end. I&#x27;ll share more once we&#x27;ve talked.<p>You&#x27;ve designed, shipped and run a backend service end to end, on call included. And you&#x27;ve done serious work with language models: evaluation and reliability, beyond demos. We can&#x27;t sponsor visas, now or later, so you need to be authorized to work in the US without sponsorship.<p>To apply, answer the two questions below and email them to engineers \\[at\\] tasig.ai.<p>Two questions, about 15 minutes. Answer from your own work, in your own words; a few paragraphs each is plenty. We read for specifics, not polish, so rough notes beat a finished essay.<p>1. Tell us about a backend service you designed, shipped and ran, where a wrong output would have cost the business the most. What did it do, what was your part, and were you on call for it? What could go wrong, and how did you know it was producing the right outputs in production?<p>2. Tell us about the most demanding work you have done with language models. What were you trying to get the model to do, what failed, and what did you change? How did you know it worked?",
+   "parent_id": 50716606,
+   "type": "comment",
+   "children": []
+  },
+  {
+   "id": 50716634,
+   "author": "hn_user_2",
+   "created_at": "2026-12-01T16:02:49.000Z",
+   "created_at_i": 1796140969,
+   "text": "Shepherd (Series B) | ONSITE | San Francisco, CA &amp; New York City, NY<p>At Shepherd, we&#x27;re pursuing the most ambitious technical vision in commercial insurance: fully autonomous underwriting. Shepherd is an AI-native commercial insurance platform transforming how high-hazard industries get covered.<p>The infrastructure behind the AI boom (data centers, semiconductor fabs, renewable energy assets) has to be built and insured, but traditional carriers weren&#x27;t built for this speed. We built Shepherd to solve that.<p>We announced our $42M Series B earlier this year! That brings our total funding to over $60M — led by Intact Private Capital, the investment arm of one of the largest insurers in the world. Intact is not only our lead investor but also a carrier partner, a testament to the confidence the incumbent industry has in what we&#x27;re building.<p>We’re looking for product-minded, high ownership engineers to join our team! The Engineering team is HQ’d in SF, but we’re growing in NYC now too!<p>We’re hiring for 4 Senior SWEs, 1 MLE and 1 PM in SF, and 1 Staff SWE in NYC. Engineers own projects end-to-end so full stack ability is expected.<p>Check out our open roles here: <a href=\"https:&#x2F;&#x2F;shepherdinsurance.com&#x2F;careers\">https:&#x2F;&#x2F;shepherdinsurance.com&#x2F;careers</a> Our stack includes: Typescript, React, Next.js, GraphQL w&#x2F; Apollo, Node.js, Postgres &amp; Redis – If you have experience building AI agents or multi-step reasoning systems, we’d love to hear from you.<p>* In the form, be sure to mention that you heard about this opportunity via Hacker News. If you want to read more about our team and culture, check out our blog: <a href=\"https:&#x2F;&#x2F;shepherdinsurance.com&#x2F;blog\">https:&#x2F;&#x2F;shepherdinsurance.com&#x2F;blog</a>",
+   "parent_id": 50716606,
+   "type": "comment",
+   "children": []
+  },
+  {
+   "id": 50716636,
+   "author": "hn_user_3",
+   "created_at": "2026-12-01T16:02:53.000Z",
+   "created_at_i": 1796140973,
+   "text": "We The Flywheel | Agentic QA Engineer | REMOTE (worldwide) | Contract, hourly, 10-20 h&#x2F;week<p>We run a portfolio of 500+ sites and products, built and maintained with a team of AI agents. We need someone to check that what the agents ship actually works and feels right.<p>You&#x27;ll write the prompts that drive agent-run tests, run end-to-end checks of real user journeys (sign-up, sign-in, forms, checkout), confirm real issues, throw out false alarms, and say plainly when a page looks or feels off. You should be comfortable prompting AI tools for testing and know the difference between unit, integration and end-to-end tests.<p>Everyone completes the same short assessment. No paid trials, no agencies.<p>Apply: <a href=\"https:&#x2F;&#x2F;wetheflywheel.com&#x2F;en&#x2F;careers&#x2F;agentic-qa-engineer&#x2F;?utm_source=hackernews&amp;utm_medium=whoishiring&amp;utm_campaign=hn-2026-12\" rel=\"nofollow\">https:&#x2F;&#x2F;wetheflywheel.com&#x2F;en&#x2F;careers&#x2F;agentic-qa-engineer&#x2F;?ut...</a><p>Other open roles: <a href=\"https:&#x2F;&#x2F;wetheflywheel.com&#x2F;en&#x2F;careers&#x2F;?utm_source=hackernews&amp;utm_medium=whoishiring&amp;utm_campaign=hn-2026-12\" rel=\"nofollow\">https:&#x2F;&#x2F;wetheflywheel.com&#x2F;en&#x2F;careers&#x2F;?utm_source=hackernews&amp;...</a>",
+   "parent_id": 50716606,
+   "type": "comment",
+   "children": []
+  },
+  {
+   "id": 50716639,
+   "author": "hn_user_4",
+   "created_at": "2026-12-01T16:02:56.000Z",
+   "created_at_i": 1796140976,
+   "text": "Coveo | Multiple roles | Canada, US | Full-time | Hybrid&#x2F;Remote<p>At Coveo, we build AI-powered systems that bring hyper-personalization to every enterprise experience, whether it&#x27;s e-commerce, customer service, or internal workplace tools. Our platform helps users find what they need, when they need it.<p>We&#x27;re hiring for engineering roles:<p>Senior Applied Scientist (NLP) | Montreal or Quebec City | Hybrid\nDesign, evaluate and ship language-based AI at the intersection of RAG, information retrieval, semantic search, question answering and agentic systems. 4+ years applying NLP to production systems, strong Python (HuggingFace, Pandas&#x2F;Polars, MLFlow), and experience evaluating LLM-based systems.\n<a href=\"https:&#x2F;&#x2F;grnh.se&#x2F;288mdz8m2us\" rel=\"nofollow\">https:&#x2F;&#x2F;grnh.se&#x2F;288mdz8m2us</a><p>Senior Staff Software Developer, Data Platform | Montreal | Hybrid\nSet the technical direction for 2 to 3 teams (15 to 20 developers) building the data foundation behind our data-driven and ML-driven features. Deep experience designing and evolving complex, distributed, data-intensive systems, and a platform-as-a-product mindset.\n<a href=\"https:&#x2F;&#x2F;grnh.se&#x2F;0zec2qa62us\" rel=\"nofollow\">https:&#x2F;&#x2F;grnh.se&#x2F;0zec2qa62us</a><p>Forward Deployed Engineer | Canada or US | Remote or Hybrid\nWork directly with customers to turn ambitious use cases into working prototypes across APIs, data pipelines, and front-end&#x2F;back-end systems. 7+ years of hands-on software engineering or system integration experience.\n<a href=\"https:&#x2F;&#x2F;grnh.se&#x2F;gkraf1082us\" rel=\"nofollow\">https:&#x2F;&#x2F;grnh.se&#x2F;gkraf1082us</a> (Canada), <a href=\"https:&#x2F;&#x2F;grnh.se&#x2F;fek1cizs2us\" rel=\"nofollow\">https:&#x2F;&#x2F;grnh.se&#x2F;fek1cizs2us</a> (US)<p>We offer competitive salaries, top-tier equipment, great offices, and a team that genuinely values your input.",
+   "parent_id": 50716606,
+   "type": "comment",
+   "children": []
+  },
+  {
+   "id": 50716653,
+   "author": "hn_user_5",
+   "created_at": "2026-12-01T16:03:27.000Z",
+   "created_at_i": 1796141007,
+   "text": "Qualcomm | Canada | Full Time | Engineer | Remote(Canada)| QEMU<p>My team is looking to hire an ~entry-level software developer to help us design and extend QEMU support [1] for the Hexagon DSP [2]. We&#x27;re looking for candidates who have experience coding in C, C++ or Rust* and who aren&#x27;t afraid of rolling up their sleeves and poring over disassembled code. This particular architecture is a bit more challenging than most, because it&#x27;s a bit unique. It&#x27;s a VLIW [3], so it&#x27;s a great opportunity to learn about an interesting architecture. Millions of Hexagon DSPs are out there, most are found in DragonWing&#x2F;Snapdragon&#x2F;DragonFly SoCs for Laptops, Android phones, cars and more!<p>We collaborate a lot with Open Source communities like QEMU, LLVM [4], the Linux kernel [5], and more.  I love being able to work on Open Source software at my day job.<p>The rest of the team you&#x27;d work with lives mostly in Canada, EU, US.  But the position is only available to people residing and working in Canada.<p>* So far we have a fairly small amount of software in Rust, it&#x27;s not used as much as C.<p>Apply here:<p><a href=\"https:&#x2F;&#x2F;qualcomm.wd12.myworkdayjobs.com&#x2F;External&#x2F;job&#x2F;Toronto-CAN&#x2F;Engineer_3098722\" rel=\"nofollow\">https:&#x2F;&#x2F;qualcomm.wd12.myworkdayjobs.com&#x2F;External&#x2F;job&#x2F;Toronto...</a><p>notes<p>[1] <a href=\"https:&#x2F;&#x2F;github.com&#x2F;qemu&#x2F;qemu&#x2F;tree&#x2F;master&#x2F;target&#x2F;hexagon\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;qemu&#x2F;qemu&#x2F;tree&#x2F;master&#x2F;target&#x2F;hexagon</a><p>[2] <a href=\"https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Qualcomm_Hexagon\" rel=\"nofollow\">https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Qualcomm_Hexagon</a><p>[3] <a href=\"https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Very_long_instruction_word\" rel=\"nofollow\">https:&#x2F;&#x2F;en.wikipedia.org&#x2F;wiki&#x2F;Very_long_instruction_word</a><p>[4] <a href=\"https:&#x2F;&#x2F;foundation.llvm.org&#x2F;sponsors&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;foundation.llvm.org&#x2F;sponsors&#x2F;</a><p>[5] <a href=\"https:&#x2F;&#x2F;www.linuxfoundation.org&#x2F;our-members-are-our-superpower-2&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.linuxfoundation.org&#x2F;our-members-are-our-superpow...</a>",
+   "parent_id": 50716606,
+   "type": "comment",
+   "children": []
+  },
+  {
+   "id": 50716658,
+   "author": "hn_user_6",
+   "created_at": "2026-12-01T16:03:37.000Z",
+   "created_at_i": 1796141017,
+   "text": "WireScreen (Series A) | Senior Software Engineer (Backend) &amp; Senior Machine Learning Engineer | NYC - hybrid | Full-time | $180k-$225k + equity |<p>WireScreen is a fast-growing Sequoia-backed Series A startup building the go-to open source intelligence platform for navigating global supply chains and China-related risk. While China maintains some of the world’s most detailed corporate ownership records, the real challenge is connecting the dots. That’s where we come in: surfacing the networks, relationships, and financial ties behind companies to support national security, compliance, and regulatory oversight.<p>We’re looking for senior software engineers on the backend to help build the future of our platform: processing hundreds of millions of entities every day, building performant APIs for analysis, reporting and investigation workflows with real-world impact. Strong backend generalists tend to excel in this role, but specialists in API or data work would also be excellent fits.<p>We’re also looking for senior machine learning engineers to level up our entity resolution algorithms and expand our use of LLM technology - for that role we’re looking for 5+ years experience with training and deploying ML models in clustering problems, so either knowledge graphs, entity resolution, recommendation engines, cohort analysis or outlier&#x2F;anomaly detection.<p>In both cases you’d join an awesome, tight-knit group of great people who are working on difficult problems with meaningful impact. We’re in the office 3 days a week here in New York.<p>Apply here (Backend): <a href=\"https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;wirescreen&#x2F;a45da573-ba69-4481-bdc7-ccf82eee8f42?utm_source=xgRXlw271G\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;wirescreen&#x2F;a45da573-ba69-4481-bdc7-...</a><p>Apply here (Machine Learning): <a href=\"https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;wirescreen&#x2F;3a5f1985-b7bd-4286-bbca-f91fee9557a3?utm_source=xgRXlw271G\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;wirescreen&#x2F;3a5f1985-b7bd-4286-bbca-...</a><p>Or you can reach out to me directly at hiring@wirescreen.example - strongly prefer it if you write the message yourself :)",
+   "parent_id": 50716606,
+   "type": "comment",
+   "children": []
+  },
+  {
+   "id": 50716680,
+   "author": "hn_user_7",
+   "created_at": "2026-12-01T16:04:52.000Z",
+   "created_at_i": 1796141092,
+   "text": "Pensa | Full Time | Founding AI&#x2F;ML Lead | San Francisco (U.S. Person Required) | Making hardware easier to build.<p>Pensa is building AI that turns hardware designs into clear instructions anyone can build from. We work side by side with aerospace and defense manufacturers, and our team has shipped 90+ parts to space, so we know how hard building hardware is.<p>We are looking for an AI researcher who can take AI from messy data to a working product and make sense of complex design data.<p>Package: Health insurance, competitive equity, competitive salary<p>Email: hiring@pensa.example with the subject line &quot;Founding AI&#x2F;ML Lead Application&quot;<p>Website: pensatechnologies.com",
+   "parent_id": 50716606,
+   "type": "comment",
+   "children": []
+  },
+  {
+   "id": 50716799,
+   "author": "hn_user_8",
+   "created_at": "2026-12-01T16:11:39.000Z",
+   "created_at_i": 1796141499,
+   "text": "BREAKFAST Studio | Senior Software Engineer | Brooklyn, NYC (ONSITE) | Full-time | $170k to $200k base + profit share | <a href=\"https:&#x2F;&#x2F;theartistbreakfast.com\" rel=\"nofollow\">https:&#x2F;&#x2F;theartistbreakfast.com</a><p>We&#x27;re a kinetic art studio at the Brooklyn Navy Yard. Our sculptures are thousands of motors moving in sync, fed by live data, installed in buildings around the world and built to run for a decade. Behind them is a fleet of hundreds of Linux controllers on client sites, each one calling home to the studio.<p>We&#x27;re looking for the engineer who keeps all of it running and decides how it grows. You&#x27;ll own the fleet (provisioning, packaging, remote updates, the VPN and certificates, monitoring), choose the hardware for each new piece, look after our AWS and studio infrastructure, and trace faults through the whole chain: motor, bus, controller, client network, data feed. Day to day that means Python services and tools, Bash and CI, and now and then some C on our STM32 boards. Coming up: new installations in Brazil, Houston and Singapore.<p>You: 7+ years building and running systems in the real world. Deep Linux on machines you could physically touch, not only cloud. Networking beyond the basics (VPNs, VLANs, getting a device online inside a corporate network) and practical security for a fleet. You see what&#x27;s coming and act on it without waiting for a spec. Bonus: field device fleets, RS-485 or CAN, show control (Art-Net, sACN, QLab), and an eye for beautiful movement and design.<p>On-site in Brooklyn with occasional travel to installs. Health, dental, vision, 401k, and an annual profit share that every full-time person at the studio takes part in.<p>Email jobs@breakfast-studio.example with &quot;HN: Senior SWE&quot; in the subject, plus a link to code you wrote or something you built that you&#x27;d like to walk us through. More at <a href=\"https:&#x2F;&#x2F;theartistbreakfast.com&#x2F;jobs\" rel=\"nofollow\">https:&#x2F;&#x2F;theartistbreakfast.com&#x2F;jobs</a>",
+   "parent_id": 50716606,
+   "type": "comment",
+   "children": []
+  }
+ ],
+ "created_at": "2026-12-01T16:01:40.000Z",
+ "created_at_i": 1796140900,
+ "id": 50716606,
+ "options": [],
+ "parent_id": null,
+ "points": 236,
+ "story_id": 50716606,
+ "text": "Please state the location and include REMOTE for remote work, REMOTE (US)\nor similar if the country is restricted, and ONSITE when remote work is <i>not</i> an option.<p>Please only post if you personally are part of the hiring company—no\nrecruiting firms or job boards. One post per company. If it isn&#x27;t a household name,\nexplain what your company does.<p>Please only post if you are actively filling a position and are committed\nto replying to applicants.<p>Commenters: please don&#x27;t reply to job posts to complain about\nsomething. It&#x27;s off topic here.<p>Readers: please only email if you are personally interested in the job.<p>Searchers: try <a href=\"https:&#x2F;&#x2F;gethnjobs.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;gethnjobs.com&#x2F;</a>, <a href=\"https:&#x2F;&#x2F;hnwork.app\" rel=\"nofollow\">https:&#x2F;&#x2F;hnwork.app</a>,\n<a href=\"https:&#x2F;&#x2F;dheerajck.github.io&#x2F;hnwhoishiring&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;dheerajck.github.io&#x2F;hnwhoishiring&#x2F;</a>, <a href=\"http:&#x2F;&#x2F;nchelluri.github.io&#x2F;hnjobs&#x2F;\" rel=\"nofollow\">http:&#x2F;&#x2F;nchelluri.github.io&#x2F;hnjobs&#x2F;</a>,\n<a href=\"https:&#x2F;&#x2F;hnjobs.emilburzo.com\" rel=\"nofollow\">https:&#x2F;&#x2F;hnjobs.emilburzo.com</a>.<p>Don&#x27;t miss this other fine thread: <i>Who wants to be hired?</i> <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50716605\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50716605</a>",
+ "title": "Ask HN: Who is hiring? (December 2026)",
+ "type": "story",
+ "url": null
+}
