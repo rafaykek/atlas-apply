@@ -58,6 +58,7 @@ from app.automation.pagestate import (
     sign_in_wall,
 )
 from app.automation.schema import PreparedAnswer
+from app.core.netguard import blocked_reason
 
 log = logging.getLogger("atlas.submit")
 
@@ -365,6 +366,11 @@ def _run(bs: BrowserSession, plan: SubmissionPlan, adapter: Adapter, *, assisted
         )
 
     target = adapter.form_url(plan.url)
+    blocked = blocked_reason(target)
+    if blocked:
+        return result("failed", "blocked_destination", errors=[f"refused to open {target}: {blocked}"],
+                      message="The application link points to this computer or a private network, so Atlas "
+                              "Apply won't open it. Check the posting and apply manually if it is genuine.")
     try:
         page.goto(target, wait_until="domcontentloaded")
     except Exception as exc:  # noqa: BLE001 - DNS / timeout / HTTP: nothing submitted, safe to retry

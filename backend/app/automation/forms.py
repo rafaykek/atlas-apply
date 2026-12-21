@@ -26,6 +26,7 @@ from app.automation.pagestate import (
     sign_in_wall,
 )
 from app.automation.schema import STANDARD_KEYS, FormField, FormSchema
+from app.core.netguard import blocked_reason
 
 log = logging.getLogger("atlas.forms")
 
@@ -535,6 +536,10 @@ def extract_form(url: str, method: str, *, open_comboboxes: bool = True, timeout
             notes=[f"{adapter.label} requires a candidate account: sign in once "
                    "(python -m app.automation.browser login <url>) and complete it in assisted mode."],
         )
+    blocked = blocked_reason(target)
+    if blocked:
+        return FormSchema(url=target, method=method, fields=[],
+                          notes=[f"Atlas Apply won't open this link: {blocked}. Apply via the posting if it is genuine."])
     notes: list[str] = []
     with BrowserSession(lock_timeout_s=300) as bs:
         page = bs.page
