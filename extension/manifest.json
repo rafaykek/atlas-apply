@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Fill with Atlas Apply",
+  "version": "0.1.0",
+  "description": "Fills job application forms in your own Chrome with the answers and documents Atlas Apply prepared. You review and click Submit.",
+  "action": {
+    "default_title": "Fill with Atlas Apply",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": [
+    "http://localhost/*",
+    "http://127.0.0.1/*",
+    "https://*.greenhouse.io/*",
+    "https://*.lever.co/*",
+    "https://*.ashbyhq.com/*",
+    "https://*.workable.com/*",
+    "https://*.smartrecruiters.com/*",
+    "https://*.myworkdayjobs.com/*",
+    "https://*.recruitee.com/*",
+    "https://*.teamtailor.com/*",
+    "https://*.personio.de/*",
+    "https://*.personio.com/*",
+    "https://*.bamboohr.com/*",
+    "https://*.jobvite.com/*",
+    "https://*.breezy.hr/*"
+  ],
+  "optional_host_permissions": ["http://*/*", "https://*/*"],
+  "minimum_chrome_version": "116"
+}

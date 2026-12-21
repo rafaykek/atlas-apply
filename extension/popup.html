@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Fill with Atlas Apply</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <strong>Fill with Atlas Apply</strong>
+      <button id="settings" class="link" type="button" hidden>Settings</button>
+    </header>
+
+    <section id="connect" hidden>
+      <p class="muted">Connect to your Atlas Apply. Create a token in Atlas Apply under <b>Settings → Browser extension</b>.</p>
+      <label>Atlas Apply address <input id="base" type="url" placeholder="http://localhost:8000" /></label>
+      <label>Token <input id="token" type="password" placeholder="atl_…" autocomplete="off" /></label>
+      <button id="save" class="primary" type="button">Connect</button>
+      <p id="connect-msg" class="msg"></p>
+    </section>
+
+    <section id="main" hidden>
+      <label>Application
+        <select id="app"></select>
+      </label>
+      <p id="match-note" class="muted"></p>
+      <p id="unresolved" class="warn" hidden></p>
+      <button id="fill" class="primary" type="button">Fill this form</button>
+      <p class="muted small">Atlas Apply fills the fields and uploads your CV. It never clicks Submit: check the form, complete any CAPTCHA, and submit it yourself.</p>
+      <div id="report" hidden></div>
+      <hr />
+      <button id="record" type="button">I submitted it: record in Atlas Apply</button>
+      <p id="msg" class="msg"></p>
+    </section>
+    <script src="popup.js"></script>
+  </body>
+</html>
