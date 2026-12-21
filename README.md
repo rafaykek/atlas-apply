@@ -163,5 +163,5 @@ data/            your data (git-ignored): CV versions, documents, database, brow
 
 ## License
 
-[MIT](LICENSE) © 2026 Abdul Rafay. Atlas Apply is provided as is. You're responsible for how you use it and for
+[MIT](LICENSE). Atlas Apply is provided as is. You're responsible for how you use it and for
 following the terms of the job sites and employers it contacts on your behalf.
