@@ -81,16 +81,20 @@ def db():
 
 
 @pytest.fixture
-def client():
+def client(monkeypatch: pytest.MonkeyPatch):
     """Authenticated TestClient (owner) that sends the CSRF header automatically."""
     from fastapi.testclient import TestClient
 
+    from app.config import reset_settings_cache
     from app.main import create_app
 
+    monkeypatch.setenv("SETUP_TOKEN", "test-setup-token")  # TestClient isn't a direct local browser
+    reset_settings_cache()
     app = create_app()
     with TestClient(app) as c:
         c.headers.update({"X-Atlas-CSRF": "1"})
-        r = c.post("/api/auth/setup", json={"email": "owner@example.com", "password": "correct-horse-battery"})
+        r = c.post("/api/auth/setup", json={"email": "owner@example.com", "password": "correct-horse-battery",
+                                            "setup_token": "test-setup-token"})
         assert r.status_code == 200, r.text
         yield c
 
