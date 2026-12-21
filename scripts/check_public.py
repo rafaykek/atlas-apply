@@ -185,6 +185,9 @@ def main() -> int:
                 m = rx.search(line)
                 if m and not any(p in line for p in PLACEHOLDER_URL_PASSWORDS):
                     findings.append(f"{f}:{n}  secret pattern: {name}")
+            # The copyright holder's name in LICENSE is deliberate authorship, not leaked data.
+            if f == "LICENSE" and line.startswith("Copyright (c)"):
+                continue
             for pat in term_pats:
                 if pat.search(line):
                     findings.append(f"{f}:{n}  your identifier (name/email/phone/handle) appears")
