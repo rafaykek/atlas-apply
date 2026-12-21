@@ -1,0 +1,3597 @@
+{
+ "version": 1,
+ "generated_at": "2026-12-06T19:43:26+00:00",
+ "description": "Curated companies tracked by Atlas. Every board was probed and verified by backend/scripts/validate_company_seed.py; only validated entries are kept.",
+ "companies": [
+  {
+   "name": "1Password",
+   "website": "https://1password.com",
+   "ats_type": "ashby",
+   "ats_slug": "1password",
+   "tags": [
+    "infrastructure",
+    "remote-first",
+    "ca"
+   ],
+   "hq_country": "CA",
+   "validated_at": "2026-12-06T19:42:31+00:00",
+   "jobs_at_validation": 72,
+   "validation_evidence": "descriptions mention '1Password'"
+  },
+  {
+   "name": "Abridge",
+   "website": "https://abridge.com",
+   "ats_type": "ashby",
+   "ats_slug": "abridge",
+   "tags": [
+    "ai-native",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:31+00:00",
+   "jobs_at_validation": 35,
+   "validation_evidence": "descriptions mention 'Abridge'"
+  },
+  {
+   "name": "Adyen",
+   "website": "https://adyen.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "adyen",
+   "tags": [
+    "fintech",
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "NL",
+   "notes": "Amsterdam; relocation support",
+   "validated_at": "2026-12-06T19:42:32+00:00",
+   "jobs_at_validation": 247,
+   "validation_evidence": "board name 'Adyen'"
+  },
+  {
+   "name": "Airbyte",
+   "website": "https://airbyte.com",
+   "ats_type": "ashby",
+   "ats_slug": "airbyte",
+   "tags": [
+    "data",
+    "devtools",
+    "remote-first",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:32+00:00",
+   "jobs_at_validation": 11,
+   "validation_evidence": "descriptions mention 'Airbyte'"
+  },
+  {
+   "name": "Airtable",
+   "website": "https://airtable.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "airtable",
+   "tags": [
+    "enterprise-saas",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:33+00:00",
+   "jobs_at_validation": 9,
+   "validation_evidence": "board name 'Airtable'"
+  },
+  {
+   "name": "Airwallex",
+   "website": "https://airwallex.com",
+   "ats_type": "ashby",
+   "ats_slug": "airwallex",
+   "tags": [
+    "fintech",
+    "relocation-known",
+    "sg"
+   ],
+   "hq_country": "SG",
+   "validated_at": "2026-12-06T19:42:33+00:00",
+   "jobs_at_validation": 519,
+   "validation_evidence": "descriptions mention 'Airwallex'"
+  },
+  {
+   "name": "Alan",
+   "website": "https://alan.com",
+   "ats_type": "ashby",
+   "ats_slug": "alan",
+   "tags": [
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "FR",
+   "validated_at": "2026-12-06T19:44:03+00:00",
+   "jobs_at_validation": 143,
+   "validation_evidence": "https://alan.com links to this board"
+  },
+  {
+   "name": "Aleph Alpha",
+   "website": "https://aleph-alpha.com",
+   "ats_type": "ashby",
+   "ats_slug": "AlephAlpha",
+   "tags": [
+    "ai-native",
+    "ai-lab",
+    "eu"
+   ],
+   "hq_country": "DE",
+   "validated_at": "2026-12-06T19:42:32+00:00",
+   "jobs_at_validation": 8,
+   "validation_evidence": "descriptions mention 'Aleph Alpha'"
+  },
+  {
+   "name": "Algolia",
+   "website": "https://algolia.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "algolia",
+   "tags": [
+    "ai-native",
+    "enterprise-saas",
+    "eu"
+   ],
+   "hq_country": "FR",
+   "validated_at": "2026-12-06T19:42:33+00:00",
+   "jobs_at_validation": 26,
+   "validation_evidence": "board name 'Algolia'"
+  },
+  {
+   "name": "Andela",
+   "website": "https://andela.com",
+   "ats_type": "ashby",
+   "ats_slug": "andela",
+   "tags": [
+    "remote-first",
+    "hires-in-asia",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:32+00:00",
+   "jobs_at_validation": 1,
+   "validation_evidence": "descriptions mention 'Andela'"
+  },
+  {
+   "name": "Anthropic",
+   "website": "https://anthropic.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "anthropic",
+   "tags": [
+    "ai-native",
+    "ai-lab",
+    "relocation-known",
+    "us"
+   ],
+   "hq_country": "US",
+   "notes": "AI safety lab; sponsors visas for many roles",
+   "validated_at": "2026-12-06T19:42:35+00:00",
+   "jobs_at_validation": 667,
+   "validation_evidence": "board name 'Anthropic'"
+  },
+  {
+   "name": "Anyscale",
+   "website": "https://anyscale.com",
+   "ats_type": "ashby",
+   "ats_slug": "anyscale",
+   "tags": [
+    "ai-native",
+    "infrastructure",
+    "us"
+   ],
+   "hq_country": "US",
+   "notes": "Ray / LLM infrastructure",
+   "validated_at": "2026-12-06T19:42:33+00:00",
+   "jobs_at_validation": 24,
+   "validation_evidence": "descriptions mention anyscale.com"
+  },
+  {
+   "name": "Arize AI",
+   "website": "https://arize.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "arizeai",
+   "tags": [
+    "ai-native",
+    "llm-tooling",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:35+00:00",
+   "jobs_at_validation": 18,
+   "validation_evidence": "board name 'Arize AI'"
+  },
+  {
+   "name": "Asana",
+   "website": "https://asana.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "asana",
+   "tags": [
+    "enterprise-saas",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:35+00:00",
+   "jobs_at_validation": 111,
+   "validation_evidence": "board name 'Asana'"
+  },
+  {
+   "name": "AssemblyAI",
+   "website": "https://assemblyai.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "assemblyai",
+   "tags": [
+    "ai-native",
+    "remote-first",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:35+00:00",
+   "jobs_at_validation": 17,
+   "validation_evidence": "board name 'AssemblyAI'"
+  },
+  {
+   "name": "Astronomer",
+   "website": "https://astronomer.io",
+   "ats_type": "ashby",
+   "ats_slug": "astronomer",
+   "tags": [
+    "data",
+    "devtools",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:33+00:00",
+   "jobs_at_validation": 23,
+   "validation_evidence": "descriptions mention astronomer.io"
+  },
+  {
+   "name": "Auto1 Group",
+   "website": "https://auto1-group.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "auto1group",
+   "tags": [
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "DE",
+   "validated_at": "2026-12-06T19:42:36+00:00",
+   "jobs_at_validation": 474,
+   "validation_evidence": "board name 'AUTO1 Group'"
+  },
+  {
+   "name": "Babbel",
+   "website": "https://babbel.com",
+   "ats_type": "ashby",
+   "ats_slug": "babbel",
+   "tags": [
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "DE",
+   "validated_at": "2026-12-06T19:42:33+00:00",
+   "jobs_at_validation": 9,
+   "validation_evidence": "descriptions mention 'Babbel'"
+  },
+  {
+   "name": "Baseten",
+   "website": "https://baseten.co",
+   "ats_type": "ashby",
+   "ats_slug": "baseten",
+   "tags": [
+    "ai-native",
+    "infrastructure",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:34+00:00",
+   "jobs_at_validation": 113,
+   "validation_evidence": "descriptions mention baseten.co"
+  },
+  {
+   "name": "Benevity",
+   "website": "https://benevity.com",
+   "ats_type": "ashby",
+   "ats_slug": "benevity",
+   "tags": [
+    "enterprise-saas",
+    "ca"
+   ],
+   "hq_country": "CA",
+   "validated_at": "2026-12-06T19:42:34+00:00",
+   "jobs_at_validation": 24,
+   "validation_evidence": "descriptions mention 'Benevity'"
+  },
+  {
+   "name": "Bird",
+   "website": "https://bird.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "bird",
+   "tags": [
+    "enterprise-saas",
+    "eu"
+   ],
+   "hq_country": "NL",
+   "validated_at": "2026-12-06T19:42:36+00:00",
+   "jobs_at_validation": 1,
+   "validation_evidence": "board name 'Bird'"
+  },
+  {
+   "name": "Bitpanda",
+   "website": "https://bitpanda.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "bitpanda",
+   "tags": [
+    "fintech",
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "AT",
+   "validated_at": "2026-12-06T19:42:37+00:00",
+   "jobs_at_validation": 26,
+   "validation_evidence": "board name 'Bitpanda'"
+  },
+  {
+   "name": "Bitwarden",
+   "website": "https://bitwarden.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "bitwarden",
+   "tags": [
+    "infrastructure",
+    "remote-first",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:38+00:00",
+   "jobs_at_validation": 35,
+   "validation_evidence": "board name 'Bitwarden'"
+  },
+  {
+   "name": "Black Forest Labs",
+   "website": "https://bfl.ai",
+   "ats_type": "ashby",
+   "ats_slug": "black-forest-labs",
+   "tags": [
+    "ai-native",
+    "ai-lab",
+    "eu"
+   ],
+   "hq_country": "DE",
+   "validated_at": "2026-12-06T19:42:35+00:00",
+   "jobs_at_validation": 21,
+   "validation_evidence": "descriptions mention 'Black Forest Labs'"
+  },
+  {
+   "name": "Bland AI",
+   "website": "https://bland.ai",
+   "ats_type": "ashby",
+   "ats_slug": "bland",
+   "tags": [
+    "ai-native",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:35+00:00",
+   "jobs_at_validation": 17,
+   "validation_evidence": "descriptions mention 'Bland AI'"
+  },
+  {
+   "name": "Braintrust",
+   "website": "https://braintrust.dev",
+   "ats_type": "ashby",
+   "ats_slug": "Braintrust",
+   "tags": [
+    "ai-native",
+    "llm-tooling",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:35+00:00",
+   "jobs_at_validation": 37,
+   "validation_evidence": "descriptions mention 'Braintrust'"
+  },
+  {
+   "name": "Brex",
+   "website": "https://brex.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "brex",
+   "tags": [
+    "fintech",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:39+00:00",
+   "jobs_at_validation": 260,
+   "validation_evidence": "board name 'Brex'"
+  },
+  {
+   "name": "Browserbase",
+   "website": "https://browserbase.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "browserbaseinc",
+   "tags": [
+    "ai-native",
+    "devtools",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:39+00:00",
+   "jobs_at_validation": 16,
+   "validation_evidence": "board name 'Browserbase'"
+  },
+  {
+   "name": "Buffer",
+   "website": "https://buffer.com",
+   "ats_type": "ashby",
+   "ats_slug": "buffer",
+   "tags": [
+    "remote-first",
+    "us"
+   ],
+   "hq_country": "US",
+   "notes": "Fully remote",
+   "validated_at": "2026-12-06T19:42:36+00:00",
+   "jobs_at_validation": 2,
+   "validation_evidence": "descriptions mention 'Buffer'"
+  },
+  {
+   "name": "bunq",
+   "website": "https://bunq.com",
+   "ats_type": "recruitee",
+   "ats_slug": "bunq",
+   "tags": [
+    "fintech",
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "NL",
+   "validated_at": "2026-12-06T19:44:06+00:00",
+   "jobs_at_validation": 16,
+   "validation_evidence": "https://bunq.com links to this board"
+  },
+  {
+   "name": "Canonical",
+   "website": "https://canonical.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "canonical",
+   "tags": [
+    "infrastructure",
+    "remote-first",
+    "hires-in-asia",
+    "uk"
+   ],
+   "hq_country": "GB",
+   "notes": "Remote-first; hires globally incl. Pakistan",
+   "validated_at": "2026-12-06T19:42:39+00:00",
+   "jobs_at_validation": 318,
+   "validation_evidence": "board name 'Canonical'"
+  },
+  {
+   "name": "Careem",
+   "website": "https://careem.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "careem",
+   "tags": [
+    "relocation-known",
+    "hires-in-asia",
+    "ae"
+   ],
+   "hq_country": "AE",
+   "notes": "Dubai; large Pakistan engineering presence",
+   "validated_at": "2026-12-06T19:42:39+00:00",
+   "jobs_at_validation": 9,
+   "validation_evidence": "board name 'Careem'"
+  },
+  {
+   "name": "Catawiki",
+   "website": "https://catawiki.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "catawiki",
+   "tags": [
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "NL",
+   "validated_at": "2026-12-06T19:42:40+00:00",
+   "jobs_at_validation": 28,
+   "validation_evidence": "board name 'Catawiki'"
+  },
+  {
+   "name": "Celonis",
+   "website": "https://celonis.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "celonis",
+   "tags": [
+    "enterprise-saas",
+    "automation",
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "DE",
+   "notes": "Process mining",
+   "validated_at": "2026-12-06T19:42:40+00:00",
+   "jobs_at_validation": 235,
+   "validation_evidence": "board name 'Celonis'"
+  },
+  {
+   "name": "Cerebras",
+   "website": "https://cerebras.ai",
+   "ats_type": "ashby",
+   "ats_slug": "cerebras",
+   "tags": [
+    "ai-native",
+    "infrastructure",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:38+00:00",
+   "jobs_at_validation": 111,
+   "validation_evidence": "descriptions mention 'Cerebras'"
+  },
+  {
+   "name": "Channable",
+   "website": "https://channable.com",
+   "ats_type": "recruitee",
+   "ats_slug": "channable",
+   "tags": [
+    "enterprise-saas",
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "NL",
+   "notes": "Utrecht",
+   "validated_at": "2026-12-06T19:42:39+00:00",
+   "jobs_at_validation": 9,
+   "validation_evidence": "descriptions mention 'Channable'"
+  },
+  {
+   "name": "Character.AI",
+   "website": "https://character.ai",
+   "ats_type": "ashby",
+   "ats_slug": "character",
+   "tags": [
+    "ai-native",
+    "ai-lab",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:38+00:00",
+   "jobs_at_validation": 13,
+   "validation_evidence": "descriptions mention character.ai"
+  },
+  {
+   "name": "Checkout.com",
+   "website": "https://checkout.com",
+   "ats_type": "ashby",
+   "ats_slug": "checkout.com",
+   "tags": [
+    "fintech",
+    "relocation-known",
+    "uk"
+   ],
+   "hq_country": "GB",
+   "validated_at": "2026-12-06T19:42:38+00:00",
+   "jobs_at_validation": 165,
+   "validation_evidence": "descriptions mention checkout.com"
+  },
+  {
+   "name": "Cleo",
+   "website": "https://meetcleo.com",
+   "ats_type": "ashby",
+   "ats_slug": "cleo-2",
+   "tags": [
+    "fintech",
+    "ai-native",
+    "relocation-known",
+    "uk"
+   ],
+   "hq_country": "GB",
+   "validated_at": "2026-12-06T19:44:10+00:00",
+   "jobs_at_validation": 21,
+   "validation_evidence": "https://meetcleo.com links to this board"
+  },
+  {
+   "name": "Clerk",
+   "website": "https://clerk.com",
+   "ats_type": "ashby",
+   "ats_slug": "Clerk",
+   "tags": [
+    "devtools",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:39+00:00",
+   "jobs_at_validation": 2,
+   "validation_evidence": "descriptions mention clerk.com"
+  },
+  {
+   "name": "ClickHouse",
+   "website": "https://clickhouse.com",
+   "ats_type": "ashby",
+   "ats_slug": "clickhouse",
+   "tags": [
+    "infrastructure",
+    "remote-first",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:39+00:00",
+   "jobs_at_validation": 215,
+   "validation_evidence": "descriptions mention 'ClickHouse'"
+  },
+  {
+   "name": "Close",
+   "website": "https://close.com",
+   "ats_type": "ashby",
+   "ats_slug": "close",
+   "tags": [
+    "enterprise-saas",
+    "remote-first",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:44:07+00:00",
+   "jobs_at_validation": 3,
+   "validation_evidence": "https://close.com links to this board"
+  },
+  {
+   "name": "Cloudflare",
+   "website": "https://cloudflare.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "cloudflare",
+   "tags": [
+    "infrastructure",
+    "relocation-known",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:42+00:00",
+   "jobs_at_validation": 540,
+   "validation_evidence": "board name 'Cloudflare'"
+  },
+  {
+   "name": "Cockroach Labs",
+   "website": "https://cockroachlabs.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "cockroachlabs",
+   "tags": [
+    "infrastructure",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:42+00:00",
+   "jobs_at_validation": 7,
+   "validation_evidence": "board name 'Cockroach Labs'"
+  },
+  {
+   "name": "Cognite",
+   "website": "https://cognite.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "cognite",
+   "tags": [
+    "ai-native",
+    "data",
+    "eu"
+   ],
+   "hq_country": "NO",
+   "validated_at": "2026-12-06T19:44:08+00:00",
+   "jobs_at_validation": 53,
+   "validation_evidence": "board name 'Cognite - AI for Industry'"
+  },
+  {
+   "name": "Cohere",
+   "website": "https://cohere.com",
+   "ats_type": "ashby",
+   "ats_slug": "cohere",
+   "tags": [
+    "ai-native",
+    "ai-lab",
+    "relocation-known",
+    "ca"
+   ],
+   "hq_country": "CA",
+   "notes": "Toronto/London/NY; enterprise LLMs",
+   "validated_at": "2026-12-06T19:42:40+00:00",
+   "jobs_at_validation": 113,
+   "validation_evidence": "descriptions mention 'Cohere'"
+  },
+  {
+   "name": "Cohere Health",
+   "website": "https://coherehealth.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "coherehealth",
+   "tags": [
+    "ai-native",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:43+00:00",
+   "jobs_at_validation": 54,
+   "validation_evidence": "board name 'Cohere Health'"
+  },
+  {
+   "name": "Coinbase",
+   "website": "https://coinbase.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "coinbase",
+   "tags": [
+    "fintech",
+    "remote-first",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:43+00:00",
+   "jobs_at_validation": 259,
+   "validation_evidence": "board name 'Coinbase'"
+  },
+  {
+   "name": "Consensys",
+   "website": "https://consensys.io",
+   "ats_type": "ashby",
+   "ats_slug": "consensys",
+   "tags": [
+    "remote-first",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:40+00:00",
+   "jobs_at_validation": 4,
+   "validation_evidence": "descriptions mention 'Consensys'"
+  },
+  {
+   "name": "Contentful",
+   "website": "https://contentful.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "contentful",
+   "tags": [
+    "enterprise-saas",
+    "devtools",
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "DE",
+   "validated_at": "2026-12-06T19:42:43+00:00",
+   "jobs_at_validation": 48,
+   "validation_evidence": "board name 'Contentful'"
+  },
+  {
+   "name": "Contentsquare",
+   "website": "https://contentsquare.com",
+   "ats_type": "lever",
+   "ats_slug": "contentsquare",
+   "tags": [
+    "enterprise-saas",
+    "eu"
+   ],
+   "hq_country": "FR",
+   "validated_at": "2026-12-06T19:42:43+00:00",
+   "jobs_at_validation": 28,
+   "validation_evidence": "descriptions mention 'Contentsquare'"
+  },
+  {
+   "name": "CoreWeave",
+   "website": "https://coreweave.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "coreweave",
+   "tags": [
+    "ai-native",
+    "infrastructure",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:44+00:00",
+   "jobs_at_validation": 331,
+   "validation_evidence": "board name 'CoreWeave'"
+  },
+  {
+   "name": "Cresta",
+   "website": "https://cresta.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "cresta",
+   "tags": [
+    "ai-native",
+    "enterprise-saas",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:45+00:00",
+   "jobs_at_validation": 68,
+   "validation_evidence": "board name 'Cresta'"
+  },
+  {
+   "name": "Databricks",
+   "website": "https://databricks.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "databricks",
+   "tags": [
+    "ai-native",
+    "data",
+    "infrastructure",
+    "relocation-known",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:46+00:00",
+   "jobs_at_validation": 845,
+   "validation_evidence": "board name 'Databricks'"
+  },
+  {
+   "name": "Datadog",
+   "website": "https://datadoghq.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "datadog",
+   "tags": [
+    "infrastructure",
+    "relocation-known",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:46+00:00",
+   "jobs_at_validation": 392,
+   "validation_evidence": "board name 'Datadog'"
+  },
+  {
+   "name": "Decagon",
+   "website": "https://decagon.ai",
+   "ats_type": "ashby",
+   "ats_slug": "decagon",
+   "tags": [
+    "ai-native",
+    "enterprise-saas",
+    "us"
+   ],
+   "hq_country": "US",
+   "notes": "AI customer support agents",
+   "validated_at": "2026-12-06T19:42:44+00:00",
+   "jobs_at_validation": 90,
+   "validation_evidence": "descriptions mention 'Decagon'"
+  },
+  {
+   "name": "Deepgram",
+   "website": "https://deepgram.com",
+   "ats_type": "ashby",
+   "ats_slug": "Deepgram",
+   "tags": [
+    "ai-native",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:44+00:00",
+   "jobs_at_validation": 39,
+   "validation_evidence": "descriptions mention 'Deepgram'"
+  },
+  {
+   "name": "DeepL",
+   "website": "https://deepl.com",
+   "ats_type": "ashby",
+   "ats_slug": "DeepL",
+   "tags": [
+    "ai-native",
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "DE",
+   "notes": "Language AI, Cologne",
+   "validated_at": "2026-12-06T19:44:15+00:00",
+   "jobs_at_validation": 8,
+   "validation_evidence": "https://deepl.com links to this board"
+  },
+  {
+   "name": "deepset",
+   "website": "https://deepset.ai",
+   "ats_type": "ashby",
+   "ats_slug": "deepsetai",
+   "tags": [
+    "ai-native",
+    "llm-tooling",
+    "eu"
+   ],
+   "hq_country": "DE",
+   "notes": "Haystack LLM framework",
+   "validated_at": "2026-12-06T19:42:44+00:00",
+   "jobs_at_validation": 3,
+   "validation_evidence": "descriptions mention 'deepset'"
+  },
+  {
+   "name": "Deliveroo",
+   "website": "https://deliveroo.co.uk",
+   "ats_type": "ashby",
+   "ats_slug": "deliveroo",
+   "tags": [
+    "relocation-known",
+    "uk"
+   ],
+   "hq_country": "GB",
+   "validated_at": "2026-12-06T19:42:44+00:00",
+   "jobs_at_validation": 13,
+   "validation_evidence": "descriptions mention 'Deliveroo'"
+  },
+  {
+   "name": "Delivery Hero",
+   "website": "https://deliveryhero.com",
+   "ats_type": "smartrecruiters",
+   "ats_slug": "DeliveryHero",
+   "tags": [
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "DE",
+   "notes": "Berlin; known for relocation support",
+   "validated_at": "2026-12-06T19:42:44+00:00",
+   "jobs_at_validation": 785,
+   "validation_evidence": "board name 'Delivery Hero'"
+  },
+  {
+   "name": "Discord",
+   "website": "https://discord.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "discord",
+   "tags": [
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:46+00:00",
+   "jobs_at_validation": 32,
+   "validation_evidence": "board name 'Discord'"
+  },
+  {
+   "name": "Doctolib",
+   "website": "https://doctolib.fr",
+   "ats_type": "ashby",
+   "ats_slug": "doctolib",
+   "tags": [
+    "eu"
+   ],
+   "hq_country": "FR",
+   "validated_at": "2026-12-06T19:42:45+00:00",
+   "jobs_at_validation": 137,
+   "validation_evidence": "descriptions mention 'Doctolib'"
+  },
+  {
+   "name": "Drata",
+   "website": "https://drata.com",
+   "ats_type": "ashby",
+   "ats_slug": "drata",
+   "tags": [
+    "enterprise-saas",
+    "remote-first",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:44:12+00:00",
+   "jobs_at_validation": 3,
+   "validation_evidence": "https://drata.com links to this board"
+  },
+  {
+   "name": "Dropbox",
+   "website": "https://dropbox.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "dropbox",
+   "tags": [
+    "enterprise-saas",
+    "remote-first",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:47+00:00",
+   "jobs_at_validation": 78,
+   "validation_evidence": "board name 'Dropbox'"
+  },
+  {
+   "name": "Duolingo",
+   "website": "https://duolingo.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "duolingo",
+   "tags": [
+    "ai-native",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:47+00:00",
+   "jobs_at_validation": 58,
+   "validation_evidence": "board name 'Duolingo'"
+  },
+  {
+   "name": "Dust",
+   "website": "https://dust.tt",
+   "ats_type": "ashby",
+   "ats_slug": "dust",
+   "tags": [
+    "ai-native",
+    "enterprise-saas",
+    "eu"
+   ],
+   "hq_country": "FR",
+   "validated_at": "2026-12-06T19:42:45+00:00",
+   "jobs_at_validation": 34,
+   "validation_evidence": "descriptions mention dust.tt"
+  },
+  {
+   "name": "E2B",
+   "website": "https://e2b.dev",
+   "ats_type": "ashby",
+   "ats_slug": "e2b",
+   "tags": [
+    "ai-native",
+    "devtools",
+    "remote-first",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:44:15+00:00",
+   "jobs_at_validation": 19,
+   "validation_evidence": "https://e2b.dev links to this board"
+  },
+  {
+   "name": "Educative",
+   "website": "https://educative.io",
+   "ats_type": "lever",
+   "ats_slug": "educative",
+   "tags": [
+    "hires-in-asia",
+    "us"
+   ],
+   "hq_country": "US",
+   "notes": "Engineering in Lahore",
+   "validated_at": "2026-12-06T19:42:45+00:00",
+   "jobs_at_validation": 12,
+   "validation_evidence": "descriptions mention 'Educative'"
+  },
+  {
+   "name": "Elastic",
+   "website": "https://elastic.co",
+   "ats_type": "greenhouse",
+   "ats_slug": "elastic",
+   "tags": [
+    "infrastructure",
+    "remote-first",
+    "hires-in-asia",
+    "us"
+   ],
+   "hq_country": "US",
+   "notes": "Distributed company; hires in many countries",
+   "validated_at": "2026-12-06T19:42:49+00:00",
+   "jobs_at_validation": 366,
+   "validation_evidence": "board name 'Elastic'"
+  },
+  {
+   "name": "ElevenLabs",
+   "website": "https://elevenlabs.io",
+   "ats_type": "ashby",
+   "ats_slug": "elevenlabs",
+   "tags": [
+    "ai-native",
+    "remote-first",
+    "hires-in-asia",
+    "uk"
+   ],
+   "hq_country": "GB",
+   "notes": "Voice AI; remote-first, hires globally",
+   "validated_at": "2026-12-06T19:42:46+00:00",
+   "jobs_at_validation": 95,
+   "validation_evidence": "descriptions mention 'ElevenLabs'"
+  },
+  {
+   "name": "Encord",
+   "website": "https://encord.com",
+   "ats_type": "ashby",
+   "ats_slug": "encord",
+   "tags": [
+    "ai-native",
+    "data",
+    "uk"
+   ],
+   "hq_country": "GB",
+   "validated_at": "2026-12-06T19:42:46+00:00",
+   "jobs_at_validation": 30,
+   "validation_evidence": "descriptions mention 'Encord'"
+  },
+  {
+   "name": "Epidemic Sound",
+   "website": "https://epidemicsound.com",
+   "ats_type": "ashby",
+   "ats_slug": "epidemic-sound",
+   "tags": [
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "SE",
+   "validated_at": "2026-12-06T19:42:46+00:00",
+   "jobs_at_validation": 32,
+   "validation_evidence": "descriptions mention 'Epidemic Sound'"
+  },
+  {
+   "name": "Exa",
+   "website": "https://exa.ai",
+   "ats_type": "ashby",
+   "ats_slug": "exa",
+   "tags": [
+    "ai-native",
+    "llm-tooling",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:47+00:00",
+   "jobs_at_validation": 78,
+   "validation_evidence": "descriptions mention exa.ai"
+  },
+  {
+   "name": "Factory",
+   "website": "https://factory.ai",
+   "ats_type": "ashby",
+   "ats_slug": "factory",
+   "tags": [
+    "ai-native",
+    "devtools",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:47+00:00",
+   "jobs_at_validation": 71,
+   "validation_evidence": "descriptions mention 'Factory'"
+  },
+  {
+   "name": "Faculty",
+   "website": "https://faculty.ai",
+   "ats_type": "ashby",
+   "ats_slug": "faculty",
+   "tags": [
+    "ai-native",
+    "relocation-known",
+    "uk"
+   ],
+   "hq_country": "GB",
+   "validated_at": "2026-12-06T19:42:47+00:00",
+   "jobs_at_validation": 99,
+   "validation_evidence": "descriptions mention faculty.ai"
+  },
+  {
+   "name": "Faire",
+   "website": "https://faire.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "faire",
+   "tags": [
+    "relocation-known",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:49+00:00",
+   "jobs_at_validation": 73,
+   "validation_evidence": "board name 'Faire'"
+  },
+  {
+   "name": "Figma",
+   "website": "https://figma.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "figma",
+   "tags": [
+    "enterprise-saas",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:49+00:00",
+   "jobs_at_validation": 132,
+   "validation_evidence": "board name 'Figma'"
+  },
+  {
+   "name": "Firecrawl",
+   "website": "https://firecrawl.dev",
+   "ats_type": "ashby",
+   "ats_slug": "firecrawl",
+   "tags": [
+    "ai-native",
+    "devtools",
+    "remote-first",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:47+00:00",
+   "jobs_at_validation": 12,
+   "validation_evidence": "descriptions mention 'Firecrawl'"
+  },
+  {
+   "name": "Fivetran",
+   "website": "https://fivetran.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "fivetran",
+   "tags": [
+    "data",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:50+00:00",
+   "jobs_at_validation": 183,
+   "validation_evidence": "board name 'Fivetran '"
+  },
+  {
+   "name": "Flipdish",
+   "website": "https://flipdish.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "flipdish",
+   "tags": [
+    "enterprise-saas",
+    "eu"
+   ],
+   "hq_country": "IE",
+   "validated_at": "2026-12-06T19:42:50+00:00",
+   "jobs_at_validation": 10,
+   "validation_evidence": "board name 'Flipdish'"
+  },
+  {
+   "name": "Flix",
+   "website": "https://flix.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "flix",
+   "tags": [
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "DE",
+   "validated_at": "2026-12-06T19:42:50+00:00",
+   "jobs_at_validation": 170,
+   "validation_evidence": "board name 'Flix'"
+  },
+  {
+   "name": "Fly.io",
+   "website": "https://fly.io",
+   "ats_type": "lever",
+   "ats_slug": "fly",
+   "tags": [
+    "infrastructure",
+    "remote-first",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:48+00:00",
+   "jobs_at_validation": 2,
+   "validation_evidence": "descriptions mention fly.io"
+  },
+  {
+   "name": "Galileo",
+   "website": "https://galileo.ai",
+   "ats_type": "greenhouse",
+   "ats_slug": "galileo",
+   "tags": [
+    "ai-native",
+    "llm-tooling",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:51+00:00",
+   "jobs_at_validation": 15,
+   "validation_evidence": "board name 'Galileo'"
+  },
+  {
+   "name": "GetYourGuide",
+   "website": "https://getyourguide.com",
+   "ats_type": "ashby",
+   "ats_slug": "getyourguide",
+   "tags": [
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "DE",
+   "notes": "Berlin/Zurich; sponsors relocation",
+   "validated_at": "2026-12-06T19:42:49+00:00",
+   "jobs_at_validation": 73,
+   "validation_evidence": "descriptions mention 'GetYourGuide'"
+  },
+  {
+   "name": "GitLab",
+   "website": "https://gitlab.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "gitlab",
+   "tags": [
+    "devtools",
+    "remote-first",
+    "hires-in-asia",
+    "us"
+   ],
+   "hq_country": "US",
+   "notes": "All-remote; hires in many countries",
+   "validated_at": "2026-12-06T19:42:52+00:00",
+   "jobs_at_validation": 231,
+   "validation_evidence": "board name 'GitLab'"
+  },
+  {
+   "name": "Glean",
+   "website": "https://glean.com",
+   "ats_type": "smartrecruiters",
+   "ats_slug": "glean",
+   "tags": [
+    "ai-native",
+    "enterprise-saas",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:49+00:00",
+   "jobs_at_validation": 1,
+   "validation_evidence": "board name 'Glean'"
+  },
+  {
+   "name": "GoCardless",
+   "website": "https://gocardless.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "gocardless",
+   "tags": [
+    "fintech",
+    "relocation-known",
+    "uk"
+   ],
+   "hq_country": "GB",
+   "validated_at": "2026-12-06T19:42:52+00:00",
+   "jobs_at_validation": 21,
+   "validation_evidence": "board name 'GoCardless'"
+  },
+  {
+   "name": "GoStudent",
+   "website": "https://gostudent.org",
+   "ats_type": "greenhouse",
+   "ats_slug": "gostudent",
+   "tags": [
+    "eu"
+   ],
+   "hq_country": "AT",
+   "validated_at": "2026-12-06T19:42:52+00:00",
+   "jobs_at_validation": 24,
+   "validation_evidence": "board name 'GoStudent'"
+  },
+  {
+   "name": "Grab",
+   "website": "https://grab.com",
+   "ats_type": "smartrecruiters",
+   "ats_slug": "grab",
+   "tags": [
+    "relocation-known",
+    "sg"
+   ],
+   "hq_country": "SG",
+   "validated_at": "2026-12-06T19:42:50+00:00",
+   "jobs_at_validation": 425,
+   "validation_evidence": "board name 'Grab'"
+  },
+  {
+   "name": "Grafana Labs",
+   "website": "https://grafana.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "grafanalabs",
+   "tags": [
+    "infrastructure",
+    "remote-first",
+    "hires-in-asia",
+    "us"
+   ],
+   "hq_country": "US",
+   "notes": "Remote-first",
+   "validated_at": "2026-12-06T19:42:53+00:00",
+   "jobs_at_validation": 137,
+   "validation_evidence": "board name 'Grafana Labs'"
+  },
+  {
+   "name": "Harvey",
+   "website": "https://harvey.ai",
+   "ats_type": "ashby",
+   "ats_slug": "harvey",
+   "tags": [
+    "ai-native",
+    "enterprise-saas",
+    "us"
+   ],
+   "hq_country": "US",
+   "notes": "Legal AI",
+   "validated_at": "2026-12-06T19:42:51+00:00",
+   "jobs_at_validation": 366,
+   "validation_evidence": "descriptions mention 'Harvey'"
+  },
+  {
+   "name": "Hebbia",
+   "website": "https://hebbia.ai",
+   "ats_type": "ashby",
+   "ats_slug": "hebbia-ai",
+   "tags": [
+    "ai-native",
+    "enterprise-saas",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:51+00:00",
+   "jobs_at_validation": 22,
+   "validation_evidence": "descriptions mention 'Hebbia'"
+  },
+  {
+   "name": "HelloFresh",
+   "website": "https://hellofresh.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "hellofresh",
+   "tags": [
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "DE",
+   "validated_at": "2026-12-06T19:42:54+00:00",
+   "jobs_at_validation": 356,
+   "validation_evidence": "board name 'HelloFresh'"
+  },
+  {
+   "name": "Help Scout",
+   "website": "https://helpscout.com",
+   "ats_type": "ashby",
+   "ats_slug": "helpscout",
+   "tags": [
+    "enterprise-saas",
+    "remote-first",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:51+00:00",
+   "jobs_at_validation": 7,
+   "validation_evidence": "descriptions mention 'Help Scout'"
+  },
+  {
+   "name": "Hex",
+   "website": "https://hex.tech",
+   "ats_type": "ashby",
+   "ats_slug": "hex",
+   "tags": [
+    "data",
+    "ai-native",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:51+00:00",
+   "jobs_at_validation": 45,
+   "validation_evidence": "descriptions mention hex.tech"
+  },
+  {
+   "name": "Hightouch",
+   "website": "https://hightouch.com",
+   "ats_type": "ashby",
+   "ats_slug": "hightouch",
+   "tags": [
+    "data",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:51+00:00",
+   "jobs_at_validation": 1,
+   "validation_evidence": "descriptions mention 'Hightouch'"
+  },
+  {
+   "name": "Hippocratic AI",
+   "website": "https://hippocraticai.com",
+   "ats_type": "ashby",
+   "ats_slug": "Hippocratic AI",
+   "tags": [
+    "ai-native",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:52+00:00",
+   "jobs_at_validation": 48,
+   "validation_evidence": "descriptions mention 'Hippocratic AI'"
+  },
+  {
+   "name": "Hootsuite",
+   "website": "https://hootsuite.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "hootsuite",
+   "tags": [
+    "enterprise-saas",
+    "ca"
+   ],
+   "hq_country": "CA",
+   "validated_at": "2026-12-06T19:42:54+00:00",
+   "jobs_at_validation": 17,
+   "validation_evidence": "board name 'Hootsuite'"
+  },
+  {
+   "name": "Hume AI",
+   "website": "https://hume.ai",
+   "ats_type": "ashby",
+   "ats_slug": "hume-ai",
+   "tags": [
+    "ai-native",
+    "ai-lab",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:52+00:00",
+   "jobs_at_validation": 6,
+   "validation_evidence": "descriptions mention 'Hume AI'"
+  },
+  {
+   "name": "Imbue",
+   "website": "https://imbue.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "imbue",
+   "tags": [
+    "ai-native",
+    "ai-lab",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:55+00:00",
+   "jobs_at_validation": 2,
+   "validation_evidence": "board name 'Imbue'"
+  },
+  {
+   "name": "Instacart",
+   "website": "https://instacart.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "instacart",
+   "tags": [
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:55+00:00",
+   "jobs_at_validation": 104,
+   "validation_evidence": "board name 'Instacart'"
+  },
+  {
+   "name": "Invisible Technologies",
+   "website": "https://invisible.co",
+   "ats_type": "greenhouse",
+   "ats_slug": "invisibletech",
+   "tags": [
+    "ai-native",
+    "remote-first",
+    "hires-in-asia",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:55+00:00",
+   "jobs_at_validation": 19,
+   "validation_evidence": "board name 'Invisible Technologies'"
+  },
+  {
+   "name": "Isomorphic Labs",
+   "website": "https://isomorphiclabs.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "isomorphiclabs",
+   "tags": [
+    "ai-native",
+    "ai-lab",
+    "uk"
+   ],
+   "hq_country": "GB",
+   "validated_at": "2026-12-06T19:42:56+00:00",
+   "jobs_at_validation": 39,
+   "validation_evidence": "board name 'Isomorphic Labs'"
+  },
+  {
+   "name": "JetBrains",
+   "website": "https://jetbrains.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "jetbrains",
+   "tags": [
+    "devtools",
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "CZ",
+   "validated_at": "2026-12-06T19:42:56+00:00",
+   "jobs_at_validation": 3,
+   "validation_evidence": "board name 'JetBrains'"
+  },
+  {
+   "name": "Jobber",
+   "website": "https://getjobber.com",
+   "ats_type": "ashby",
+   "ats_slug": "jobber",
+   "tags": [
+    "enterprise-saas",
+    "ca"
+   ],
+   "hq_country": "CA",
+   "validated_at": "2026-12-06T19:42:54+00:00",
+   "jobs_at_validation": 39,
+   "validation_evidence": "descriptions mention 'Jobber'"
+  },
+  {
+   "name": "Labelbox",
+   "website": "https://labelbox.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "labelbox",
+   "tags": [
+    "ai-native",
+    "data",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:57+00:00",
+   "jobs_at_validation": 14,
+   "validation_evidence": "board name 'Labelbox'"
+  },
+  {
+   "name": "Lambda",
+   "website": "https://lambda.ai",
+   "ats_type": "ashby",
+   "ats_slug": "lambda",
+   "tags": [
+    "ai-native",
+    "infrastructure",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:55+00:00",
+   "jobs_at_validation": 106,
+   "validation_evidence": "descriptions mention 'Lambda'"
+  },
+  {
+   "name": "LangChain",
+   "website": "https://langchain.com",
+   "ats_type": "ashby",
+   "ats_slug": "langchain",
+   "tags": [
+    "ai-native",
+    "llm-tooling",
+    "devtools",
+    "us"
+   ],
+   "hq_country": "US",
+   "notes": "LLM application framework",
+   "validated_at": "2026-12-06T19:42:55+00:00",
+   "jobs_at_validation": 103,
+   "validation_evidence": "descriptions mention 'LangChain'"
+  },
+  {
+   "name": "Legora",
+   "website": "https://legora.com",
+   "ats_type": "ashby",
+   "ats_slug": "legora",
+   "tags": [
+    "ai-native",
+    "enterprise-saas",
+    "eu"
+   ],
+   "hq_country": "SE",
+   "notes": "Legal AI, Stockholm",
+   "validated_at": "2026-12-06T19:42:55+00:00",
+   "jobs_at_validation": 322,
+   "validation_evidence": "descriptions mention 'Legora'"
+  },
+  {
+   "name": "Letta",
+   "website": "https://letta.com",
+   "ats_type": "ashby",
+   "ats_slug": "letta",
+   "tags": [
+    "ai-native",
+    "llm-tooling",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:55+00:00",
+   "jobs_at_validation": 4,
+   "validation_evidence": "descriptions mention letta.com"
+  },
+  {
+   "name": "Lightning AI",
+   "website": "https://lightning.ai",
+   "ats_type": "greenhouse",
+   "ats_slug": "lightningai",
+   "tags": [
+    "ai-native",
+    "devtools",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:57+00:00",
+   "jobs_at_validation": 50,
+   "validation_evidence": "board name 'Lightning AI'"
+  },
+  {
+   "name": "Lightspeed",
+   "website": "https://lightspeedhq.com",
+   "ats_type": "ashby",
+   "ats_slug": "lightspeed",
+   "tags": [
+    "enterprise-saas",
+    "ca"
+   ],
+   "hq_country": "CA",
+   "validated_at": "2026-12-06T19:42:56+00:00",
+   "jobs_at_validation": 9,
+   "validation_evidence": "descriptions mention 'Lightspeed'"
+  },
+  {
+   "name": "Lilt",
+   "website": "https://lilt.com",
+   "ats_type": "ashby",
+   "ats_slug": "lilt-corporate",
+   "tags": [
+    "ai-native",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:44:24+00:00",
+   "jobs_at_validation": 19,
+   "validation_evidence": "https://lilt.com links to this board"
+  },
+  {
+   "name": "Linear",
+   "website": "https://linear.app",
+   "ats_type": "ashby",
+   "ats_slug": "linear",
+   "tags": [
+    "devtools",
+    "remote-first",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:56+00:00",
+   "jobs_at_validation": 30,
+   "validation_evidence": "descriptions mention 'Linear'"
+  },
+  {
+   "name": "LiveKit",
+   "website": "https://livekit.io",
+   "ats_type": "ashby",
+   "ats_slug": "livekit",
+   "tags": [
+    "ai-native",
+    "infrastructure",
+    "remote-first",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:57+00:00",
+   "jobs_at_validation": 30,
+   "validation_evidence": "descriptions mention 'LiveKit'"
+  },
+  {
+   "name": "LlamaIndex",
+   "website": "https://llamaindex.ai",
+   "ats_type": "ashby",
+   "ats_slug": "llamaindex",
+   "tags": [
+    "ai-native",
+    "llm-tooling",
+    "devtools",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:57+00:00",
+   "jobs_at_validation": 5,
+   "validation_evidence": "descriptions mention 'LlamaIndex'"
+  },
+  {
+   "name": "Lovable",
+   "website": "https://lovable.dev",
+   "ats_type": "ashby",
+   "ats_slug": "lovable",
+   "tags": [
+    "ai-native",
+    "devtools",
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "SE",
+   "notes": "AI app builder, Stockholm",
+   "validated_at": "2026-12-06T19:42:57+00:00",
+   "jobs_at_validation": 72,
+   "validation_evidence": "descriptions mention 'Lovable'"
+  },
+  {
+   "name": "Lyft",
+   "website": "https://lyft.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "lyft",
+   "tags": [
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:58+00:00",
+   "jobs_at_validation": 147,
+   "validation_evidence": "board name 'Lyft'"
+  },
+  {
+   "name": "Magic",
+   "website": "https://magic.dev",
+   "ats_type": "ashby",
+   "ats_slug": "magic.dev",
+   "tags": [
+    "ai-native",
+    "ai-lab",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:44:25+00:00",
+   "jobs_at_validation": 8,
+   "validation_evidence": "https://magic.dev links to this board"
+  },
+  {
+   "name": "Make",
+   "website": "https://make.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "make",
+   "tags": [
+    "automation",
+    "enterprise-saas",
+    "eu"
+   ],
+   "hq_country": "CZ",
+   "validated_at": "2026-12-06T19:42:58+00:00",
+   "jobs_at_validation": 11,
+   "validation_evidence": "board name 'Make'"
+  },
+  {
+   "name": "Mercury",
+   "website": "https://mercury.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "mercury",
+   "tags": [
+    "fintech",
+    "remote-first",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:59+00:00",
+   "jobs_at_validation": 67,
+   "validation_evidence": "board name 'Mercury'"
+  },
+  {
+   "name": "Metabase",
+   "website": "https://metabase.com",
+   "ats_type": "lever",
+   "ats_slug": "metabase",
+   "tags": [
+    "data",
+    "remote-first",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:58+00:00",
+   "jobs_at_validation": 21,
+   "validation_evidence": "descriptions mention 'Metabase'"
+  },
+  {
+   "name": "Mintlify",
+   "website": "https://mintlify.com",
+   "ats_type": "ashby",
+   "ats_slug": "mintlify",
+   "tags": [
+    "ai-native",
+    "devtools",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:58+00:00",
+   "jobs_at_validation": 4,
+   "validation_evidence": "descriptions mention 'Mintlify'"
+  },
+  {
+   "name": "Mirakl",
+   "website": "https://mirakl.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "mirakl",
+   "tags": [
+    "enterprise-saas",
+    "eu"
+   ],
+   "hq_country": "FR",
+   "validated_at": "2026-12-06T19:42:59+00:00",
+   "jobs_at_validation": 23,
+   "validation_evidence": "board name 'Mirakl'"
+  },
+  {
+   "name": "Modal",
+   "website": "https://modal.com",
+   "ats_type": "ashby",
+   "ats_slug": "modal",
+   "tags": [
+    "ai-native",
+    "infrastructure",
+    "devtools",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:42:58+00:00",
+   "jobs_at_validation": 54,
+   "validation_evidence": "descriptions mention modal.com"
+  },
+  {
+   "name": "Mollie",
+   "website": "https://mollie.com",
+   "ats_type": "ashby",
+   "ats_slug": "mollie",
+   "tags": [
+    "fintech",
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "NL",
+   "validated_at": "2026-12-06T19:42:59+00:00",
+   "jobs_at_validation": 44,
+   "validation_evidence": "descriptions mention 'Mollie'"
+  },
+  {
+   "name": "MongoDB",
+   "website": "https://mongodb.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "mongodb",
+   "tags": [
+    "infrastructure",
+    "relocation-known",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:01+00:00",
+   "jobs_at_validation": 432,
+   "validation_evidence": "board name 'MongoDB'"
+  },
+  {
+   "name": "Monzo",
+   "website": "https://monzo.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "monzo",
+   "tags": [
+    "fintech",
+    "relocation-known",
+    "uk"
+   ],
+   "hq_country": "GB",
+   "validated_at": "2026-12-06T19:43:01+00:00",
+   "jobs_at_validation": 66,
+   "validation_evidence": "board name 'Monzo'"
+  },
+  {
+   "name": "Motive",
+   "website": "https://gomotive.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "gomotive",
+   "tags": [
+    "ai-native",
+    "hires-in-asia",
+    "us"
+   ],
+   "hq_country": "US",
+   "notes": "Large engineering teams in Islamabad and Lahore",
+   "validated_at": "2026-12-06T19:43:01+00:00",
+   "jobs_at_validation": 188,
+   "validation_evidence": "board name 'Motive'"
+  },
+  {
+   "name": "Mozilla",
+   "website": "https://mozilla.org",
+   "ats_type": "greenhouse",
+   "ats_slug": "mozilla",
+   "tags": [
+    "remote-first",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:02+00:00",
+   "jobs_at_validation": 166,
+   "validation_evidence": "board name 'Mozilla'"
+  },
+  {
+   "name": "Multiverse",
+   "website": "https://multiverse.io",
+   "ats_type": "ashby",
+   "ats_slug": "stackfuel",
+   "tags": [
+    "enterprise-saas",
+    "uk"
+   ],
+   "hq_country": "GB",
+   "validated_at": "2026-12-06T19:42:59+00:00",
+   "jobs_at_validation": 27,
+   "validation_evidence": "descriptions mention 'Multiverse'"
+  },
+  {
+   "name": "Mux",
+   "website": "https://mux.com",
+   "ats_type": "ashby",
+   "ats_slug": "mux",
+   "tags": [
+    "infrastructure",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:44:27+00:00",
+   "jobs_at_validation": 1,
+   "validation_evidence": "https://mux.com links to this board"
+  },
+  {
+   "name": "N26",
+   "website": "https://n26.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "n26",
+   "tags": [
+    "fintech",
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "DE",
+   "validated_at": "2026-12-06T19:43:02+00:00",
+   "jobs_at_validation": 25,
+   "validation_evidence": "board name 'N26'"
+  },
+  {
+   "name": "n8n",
+   "website": "https://n8n.io",
+   "ats_type": "ashby",
+   "ats_slug": "n8n",
+   "tags": [
+    "ai-native",
+    "automation",
+    "devtools",
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "DE",
+   "notes": "Workflow automation, Berlin",
+   "validated_at": "2026-12-06T19:44:29+00:00",
+   "jobs_at_validation": 87,
+   "validation_evidence": "https://n8n.io links to this board"
+  },
+  {
+   "name": "Nebius",
+   "website": "https://nebius.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "nebius",
+   "tags": [
+    "ai-native",
+    "infrastructure",
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "NL",
+   "notes": "Amsterdam; AI cloud",
+   "validated_at": "2026-12-06T19:43:02+00:00",
+   "jobs_at_validation": 340,
+   "validation_evidence": "board name 'Nebius'"
+  },
+  {
+   "name": "Netlify",
+   "website": "https://netlify.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "netlify",
+   "tags": [
+    "devtools",
+    "remote-first",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:03+00:00",
+   "jobs_at_validation": 5,
+   "validation_evidence": "board name 'Netlify'"
+  },
+  {
+   "name": "Nexthink",
+   "website": "https://nexthink.com",
+   "ats_type": "smartrecruiters",
+   "ats_slug": "nexthink",
+   "tags": [
+    "enterprise-saas",
+    "ch"
+   ],
+   "hq_country": "CH",
+   "validated_at": "2026-12-06T19:43:00+00:00",
+   "jobs_at_validation": 55,
+   "validation_evidence": "board name 'Nexthink'"
+  },
+  {
+   "name": "Ninja Van",
+   "website": "https://ninjavan.co",
+   "ats_type": "lever",
+   "ats_slug": "ninjavan",
+   "tags": [
+    "relocation-known",
+    "sg"
+   ],
+   "hq_country": "SG",
+   "validated_at": "2026-12-06T19:43:23+00:00",
+   "jobs_at_validation": 122,
+   "validation_evidence": "descriptions mention 'Ninja Van'"
+  },
+  {
+   "name": "Nium",
+   "website": "https://nium.com",
+   "ats_type": "lever",
+   "ats_slug": "nium",
+   "tags": [
+    "fintech",
+    "sg"
+   ],
+   "hq_country": "SG",
+   "validated_at": "2026-12-06T19:44:33+00:00",
+   "jobs_at_validation": 39,
+   "validation_evidence": "https://nium.com links to this board"
+  },
+  {
+   "name": "Notable",
+   "website": "https://notablehealth.com",
+   "ats_type": "ashby",
+   "ats_slug": "notable",
+   "tags": [
+    "ai-native",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:01+00:00",
+   "jobs_at_validation": 9,
+   "validation_evidence": "descriptions mention 'Notable'"
+  },
+  {
+   "name": "Notion",
+   "website": "https://notion.so",
+   "ats_type": "ashby",
+   "ats_slug": "notion",
+   "tags": [
+    "enterprise-saas",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:02+00:00",
+   "jobs_at_validation": 177,
+   "validation_evidence": "descriptions mention 'Notion'"
+  },
+  {
+   "name": "NVIDIA",
+   "website": "https://www.nvidia.com",
+   "ats_type": "workday",
+   "ats_slug": "nvidia",
+   "ats_config": {
+    "host": "nvidia.wd5.myworkdayjobs.com",
+    "tenant": "nvidia",
+    "site": "NVIDIAExternalCareerSite"
+   },
+   "tags": [
+    "ai-native",
+    "infrastructure",
+    "relocation-known",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:03+00:00",
+   "jobs_at_validation": 2000,
+   "validation_evidence": "workday tenant 'nvidia' with 2000 jobs"
+  },
+  {
+   "name": "Observe.AI",
+   "website": "https://observe.ai",
+   "ats_type": "greenhouse",
+   "ats_slug": "observeai",
+   "tags": [
+    "ai-native",
+    "enterprise-saas",
+    "hires-in-asia",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:03+00:00",
+   "jobs_at_validation": 10,
+   "validation_evidence": "board name 'Observe.AI'"
+  },
+  {
+   "name": "Okta",
+   "website": "https://okta.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "okta",
+   "tags": [
+    "infrastructure",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:04+00:00",
+   "jobs_at_validation": 358,
+   "validation_evidence": "board name 'Okta'"
+  },
+  {
+   "name": "OpenAI",
+   "website": "https://openai.com",
+   "ats_type": "ashby",
+   "ats_slug": "openai",
+   "tags": [
+    "ai-native",
+    "ai-lab",
+    "relocation-known",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:03+00:00",
+   "jobs_at_validation": 884,
+   "validation_evidence": "descriptions mention openai.com"
+  },
+  {
+   "name": "Oura",
+   "website": "https://ouraring.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "oura",
+   "tags": [
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "FI",
+   "validated_at": "2026-12-06T19:43:04+00:00",
+   "jobs_at_validation": 97,
+   "validation_evidence": "board name 'ŌURA'"
+  },
+  {
+   "name": "Oyster",
+   "website": "https://oysterhr.com",
+   "ats_type": "ashby",
+   "ats_slug": "oyster",
+   "tags": [
+    "enterprise-saas",
+    "remote-first",
+    "hires-in-asia",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:04+00:00",
+   "jobs_at_validation": 12,
+   "validation_evidence": "descriptions mention oysterhr.com"
+  },
+  {
+   "name": "Paddle",
+   "website": "https://paddle.com",
+   "ats_type": "ashby",
+   "ats_slug": "paddle",
+   "tags": [
+    "fintech",
+    "enterprise-saas",
+    "uk"
+   ],
+   "hq_country": "GB",
+   "validated_at": "2026-12-06T19:43:04+00:00",
+   "jobs_at_validation": 15,
+   "validation_evidence": "descriptions mention 'Paddle'"
+  },
+  {
+   "name": "Parloa",
+   "website": "https://parloa.com",
+   "ats_type": "ashby",
+   "ats_slug": "parloa",
+   "tags": [
+    "ai-native",
+    "enterprise-saas",
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "DE",
+   "notes": "Voice AI agents, Berlin/Munich",
+   "validated_at": "2026-12-06T19:43:04+00:00",
+   "jobs_at_validation": 42,
+   "validation_evidence": "descriptions mention 'Parloa'"
+  },
+  {
+   "name": "Patronus AI",
+   "website": "https://patronus.ai",
+   "ats_type": "greenhouse",
+   "ats_slug": "patronusaiinc",
+   "tags": [
+    "ai-native",
+    "llm-tooling",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:05+00:00",
+   "jobs_at_validation": 19,
+   "validation_evidence": "board name 'Patronus AI, Inc.'"
+  },
+  {
+   "name": "Perplexity",
+   "website": "https://perplexity.ai",
+   "ats_type": "ashby",
+   "ats_slug": "perplexity",
+   "tags": [
+    "ai-native",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:05+00:00",
+   "jobs_at_validation": 143,
+   "validation_evidence": "descriptions mention 'Perplexity'"
+  },
+  {
+   "name": "Personio",
+   "website": "https://personio.com",
+   "ats_type": "personio",
+   "ats_slug": "personio",
+   "tags": [
+    "enterprise-saas",
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "DE",
+   "validated_at": "2026-12-06T19:43:05+00:00",
+   "jobs_at_validation": 7,
+   "validation_evidence": "board name 'Personio SE & Co. KG'"
+  },
+  {
+   "name": "Photoroom",
+   "website": "https://photoroom.com",
+   "ats_type": "ashby",
+   "ats_slug": "photoroom",
+   "tags": [
+    "ai-native",
+    "eu"
+   ],
+   "hq_country": "FR",
+   "validated_at": "2026-12-06T19:43:05+00:00",
+   "jobs_at_validation": 9,
+   "validation_evidence": "descriptions mention 'Photoroom'"
+  },
+  {
+   "name": "PhysicsX",
+   "website": "https://physicsx.ai",
+   "ats_type": "greenhouse",
+   "ats_slug": "physicsx",
+   "tags": [
+    "ai-native",
+    "uk"
+   ],
+   "hq_country": "GB",
+   "validated_at": "2026-12-06T19:43:05+00:00",
+   "jobs_at_validation": 45,
+   "validation_evidence": "board name 'PhysicsX'"
+  },
+  {
+   "name": "Pigment",
+   "website": "https://pigment.com",
+   "ats_type": "lever",
+   "ats_slug": "pigment",
+   "tags": [
+    "enterprise-saas",
+    "eu"
+   ],
+   "hq_country": "FR",
+   "validated_at": "2026-12-06T19:43:05+00:00",
+   "jobs_at_validation": 124,
+   "validation_evidence": "descriptions mention 'Pigment'"
+  },
+  {
+   "name": "Pika",
+   "website": "https://pika.art",
+   "ats_type": "ashby",
+   "ats_slug": "pika",
+   "tags": [
+    "ai-native",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:05+00:00",
+   "jobs_at_validation": 17,
+   "validation_evidence": "descriptions mention pika.art"
+  },
+  {
+   "name": "Pinecone",
+   "website": "https://pinecone.io",
+   "ats_type": "ashby",
+   "ats_slug": "pinecone",
+   "tags": [
+    "ai-native",
+    "infrastructure",
+    "us"
+   ],
+   "hq_country": "US",
+   "notes": "Vector database",
+   "validated_at": "2026-12-06T19:43:05+00:00",
+   "jobs_at_validation": 9,
+   "validation_evidence": "descriptions mention pinecone.io"
+  },
+  {
+   "name": "Pinterest",
+   "website": "https://pinterest.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "pinterest",
+   "tags": [
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:06+00:00",
+   "jobs_at_validation": 145,
+   "validation_evidence": "board name 'Pinterest'"
+  },
+  {
+   "name": "PlanetScale",
+   "website": "https://planetscale.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "planetscale",
+   "tags": [
+    "infrastructure",
+    "remote-first",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:06+00:00",
+   "jobs_at_validation": 6,
+   "validation_evidence": "board name 'PlanetScale'"
+  },
+  {
+   "name": "PolyAI",
+   "website": "https://poly.ai",
+   "ats_type": "greenhouse",
+   "ats_slug": "polyai",
+   "tags": [
+    "ai-native",
+    "relocation-known",
+    "uk"
+   ],
+   "hq_country": "GB",
+   "notes": "Voice assistants",
+   "validated_at": "2026-12-06T19:43:07+00:00",
+   "jobs_at_validation": 10,
+   "validation_evidence": "board name 'PolyAI'"
+  },
+  {
+   "name": "Poolside",
+   "website": "https://poolside.ai",
+   "ats_type": "ashby",
+   "ats_slug": "poolside",
+   "tags": [
+    "ai-native",
+    "ai-lab",
+    "remote-first",
+    "eu"
+   ],
+   "hq_country": "FR",
+   "validated_at": "2026-12-06T19:43:06+00:00",
+   "jobs_at_validation": 4,
+   "validation_evidence": "descriptions mention 'Poolside'"
+  },
+  {
+   "name": "PostHog",
+   "website": "https://posthog.com",
+   "ats_type": "ashby",
+   "ats_slug": "posthog",
+   "tags": [
+    "devtools",
+    "remote-first",
+    "uk"
+   ],
+   "hq_country": "GB",
+   "notes": "Fully remote",
+   "validated_at": "2026-12-06T19:43:06+00:00",
+   "jobs_at_validation": 10,
+   "validation_evidence": "descriptions mention posthog.com"
+  },
+  {
+   "name": "Prefect",
+   "website": "https://prefect.io",
+   "ats_type": "ashby",
+   "ats_slug": "prefect",
+   "tags": [
+    "data",
+    "devtools",
+    "remote-first",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:06+00:00",
+   "jobs_at_validation": 5,
+   "validation_evidence": "descriptions mention 'Prefect'"
+  },
+  {
+   "name": "Proton",
+   "website": "https://proton.me",
+   "ats_type": "greenhouse",
+   "ats_slug": "proton",
+   "tags": [
+    "infrastructure",
+    "ch"
+   ],
+   "hq_country": "CH",
+   "validated_at": "2026-12-06T19:43:07+00:00",
+   "jobs_at_validation": 45,
+   "validation_evidence": "board name 'Proton'"
+  },
+  {
+   "name": "Qdrant",
+   "website": "https://qdrant.tech",
+   "ats_type": "ashby",
+   "ats_slug": "qdrant.tech",
+   "tags": [
+    "ai-native",
+    "infrastructure",
+    "remote-first",
+    "eu"
+   ],
+   "hq_country": "DE",
+   "notes": "Vector database, remote-first",
+   "validated_at": "2026-12-06T19:43:07+00:00",
+   "jobs_at_validation": 9,
+   "validation_evidence": "descriptions mention 'Qdrant'"
+  },
+  {
+   "name": "Qonto",
+   "website": "https://qonto.com",
+   "ats_type": "ashby",
+   "ats_slug": "qonto",
+   "tags": [
+    "fintech",
+    "eu"
+   ],
+   "hq_country": "FR",
+   "validated_at": "2026-12-06T19:43:07+00:00",
+   "jobs_at_validation": 60,
+   "validation_evidence": "descriptions mention qonto.com"
+  },
+  {
+   "name": "Quantco",
+   "website": "https://quantco.com",
+   "ats_type": "lever",
+   "ats_slug": "quantco-",
+   "tags": [
+    "ai-native",
+    "data",
+    "eu"
+   ],
+   "hq_country": "DE",
+   "validated_at": "2026-12-06T19:43:07+00:00",
+   "jobs_at_validation": 15,
+   "validation_evidence": "descriptions mention 'Quantco'"
+  },
+  {
+   "name": "Railway",
+   "website": "https://railway.com",
+   "ats_type": "ashby",
+   "ats_slug": "railway",
+   "tags": [
+    "infrastructure",
+    "remote-first",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:07+00:00",
+   "jobs_at_validation": 7,
+   "validation_evidence": "descriptions mention 'Railway'"
+  },
+  {
+   "name": "Raisin",
+   "website": "https://raisin.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "raisin",
+   "tags": [
+    "fintech",
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "DE",
+   "validated_at": "2026-12-06T19:43:08+00:00",
+   "jobs_at_validation": 33,
+   "validation_evidence": "board name 'Raisin'"
+  },
+  {
+   "name": "Ramp",
+   "website": "https://ramp.com",
+   "ats_type": "ashby",
+   "ats_slug": "ramp",
+   "tags": [
+    "fintech",
+    "ai-native",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:44:45+00:00",
+   "jobs_at_validation": 185,
+   "validation_evidence": "https://ramp.com links to this board"
+  },
+  {
+   "name": "Rasa",
+   "website": "https://rasa.com",
+   "ats_type": "ashby",
+   "ats_slug": "Rasa",
+   "tags": [
+    "ai-native",
+    "llm-tooling",
+    "remote-first",
+    "eu"
+   ],
+   "hq_country": "DE",
+   "validated_at": "2026-12-06T19:44:44+00:00",
+   "jobs_at_validation": 2,
+   "validation_evidence": "https://rasa.com links to this board"
+  },
+  {
+   "name": "Reddit",
+   "website": "https://reddit.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "reddit",
+   "tags": [
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:08+00:00",
+   "jobs_at_validation": 171,
+   "validation_evidence": "board name 'Reddit'"
+  },
+  {
+   "name": "Relevance AI",
+   "website": "https://relevanceai.com",
+   "ats_type": "ashby",
+   "ats_slug": "relevanceai",
+   "tags": [
+    "ai-native",
+    "automation",
+    "au"
+   ],
+   "hq_country": "AU",
+   "notes": "AI agent platform",
+   "validated_at": "2026-12-06T19:43:08+00:00",
+   "jobs_at_validation": 1,
+   "validation_evidence": "descriptions mention 'Relevance AI'"
+  },
+  {
+   "name": "RELEX Solutions",
+   "website": "https://relexsolutions.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "relex",
+   "tags": [
+    "ai-native",
+    "enterprise-saas",
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "FI",
+   "validated_at": "2026-12-06T19:43:09+00:00",
+   "jobs_at_validation": 29,
+   "validation_evidence": "board name 'RELEX Solutions'"
+  },
+  {
+   "name": "Render",
+   "website": "https://render.com",
+   "ats_type": "ashby",
+   "ats_slug": "render",
+   "tags": [
+    "infrastructure",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:08+00:00",
+   "jobs_at_validation": 39,
+   "validation_evidence": "descriptions mention 'Render'"
+  },
+  {
+   "name": "Replit",
+   "website": "https://replit.com",
+   "ats_type": "ashby",
+   "ats_slug": "replit",
+   "tags": [
+    "ai-native",
+    "devtools",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:09+00:00",
+   "jobs_at_validation": 38,
+   "validation_evidence": "descriptions mention 'Replit'"
+  },
+  {
+   "name": "Retell AI",
+   "website": "https://retellai.com",
+   "ats_type": "ashby",
+   "ats_slug": "retell-ai",
+   "tags": [
+    "ai-native",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:09+00:00",
+   "jobs_at_validation": 14,
+   "validation_evidence": "descriptions mention 'Retell AI'"
+  },
+  {
+   "name": "Robinhood",
+   "website": "https://robinhood.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "robinhood",
+   "tags": [
+    "fintech",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:10+00:00",
+   "jobs_at_validation": 179,
+   "validation_evidence": "board name 'Robinhood'"
+  },
+  {
+   "name": "Runway",
+   "website": "https://runwayml.com",
+   "ats_type": "ashby",
+   "ats_slug": "runway",
+   "tags": [
+    "ai-native",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:09+00:00",
+   "jobs_at_validation": 3,
+   "validation_evidence": "descriptions mention 'Runway'"
+  },
+  {
+   "name": "Samsara",
+   "website": "https://samsara.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "samsara",
+   "tags": [
+    "infrastructure",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:11+00:00",
+   "jobs_at_validation": 298,
+   "validation_evidence": "board name 'Samsara'"
+  },
+  {
+   "name": "Scale AI",
+   "website": "https://scale.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "scaleai",
+   "tags": [
+    "ai-native",
+    "data",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:11+00:00",
+   "jobs_at_validation": 160,
+   "validation_evidence": "board name 'Scale AI'"
+  },
+  {
+   "name": "Scandit",
+   "website": "https://scandit.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "scandit",
+   "tags": [
+    "ai-native",
+    "ch"
+   ],
+   "hq_country": "CH",
+   "validated_at": "2026-12-06T19:43:12+00:00",
+   "jobs_at_validation": 10,
+   "validation_evidence": "board name 'Scandit'"
+  },
+  {
+   "name": "Securiti",
+   "website": "https://securiti.ai",
+   "ats_type": "smartrecruiters",
+   "ats_slug": "securiti",
+   "tags": [
+    "ai-native",
+    "hires-in-asia",
+    "us"
+   ],
+   "hq_country": "US",
+   "notes": "Engineering in Pakistan",
+   "validated_at": "2026-12-06T19:43:09+00:00",
+   "jobs_at_validation": 1,
+   "validation_evidence": "board name 'Securiti'"
+  },
+  {
+   "name": "Sentry",
+   "website": "https://sentry.io",
+   "ats_type": "ashby",
+   "ats_slug": "sentry",
+   "tags": [
+    "devtools",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:09+00:00",
+   "jobs_at_validation": 39,
+   "validation_evidence": "descriptions mention 'Sentry'"
+  },
+  {
+   "name": "Sierra",
+   "website": "https://sierra.ai",
+   "ats_type": "ashby",
+   "ats_slug": "Sierra",
+   "tags": [
+    "ai-native",
+    "enterprise-saas",
+    "us"
+   ],
+   "hq_country": "US",
+   "notes": "Conversational AI agents",
+   "validated_at": "2026-12-06T19:43:10+00:00",
+   "jobs_at_validation": 203,
+   "validation_evidence": "descriptions mention 'Sierra'"
+  },
+  {
+   "name": "SingleStore",
+   "website": "https://singlestore.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "singlestore",
+   "tags": [
+    "infrastructure",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:12+00:00",
+   "jobs_at_validation": 39,
+   "validation_evidence": "board name 'SingleStore'"
+  },
+  {
+   "name": "Smartly.io",
+   "website": "https://smartly.io",
+   "ats_type": "greenhouse",
+   "ats_slug": "smartlyio",
+   "tags": [
+    "enterprise-saas",
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "FI",
+   "validated_at": "2026-12-06T19:43:13+00:00",
+   "jobs_at_validation": 75,
+   "validation_evidence": "board name 'Smartly'"
+  },
+  {
+   "name": "Snorkel AI",
+   "website": "https://snorkel.ai",
+   "ats_type": "greenhouse",
+   "ats_slug": "snorkelai",
+   "tags": [
+    "ai-native",
+    "data",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:13+00:00",
+   "jobs_at_validation": 42,
+   "validation_evidence": "board name 'Snorkel AI'"
+  },
+  {
+   "name": "Sourcegraph",
+   "website": "https://sourcegraph.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "sourcegraph91",
+   "tags": [
+    "ai-native",
+    "devtools",
+    "remote-first",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:15+00:00",
+   "jobs_at_validation": 9,
+   "validation_evidence": "board name 'Sourcegraph'"
+  },
+  {
+   "name": "Speechify",
+   "website": "https://speechify.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "speechify",
+   "tags": [
+    "ai-native",
+    "remote-first",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:14+00:00",
+   "jobs_at_validation": 738,
+   "validation_evidence": "board name 'Speechify'"
+  },
+  {
+   "name": "Speechmatics",
+   "website": "https://speechmatics.com",
+   "ats_type": "ashby",
+   "ats_slug": "speechmatics",
+   "tags": [
+    "ai-native",
+    "uk"
+   ],
+   "hq_country": "GB",
+   "validated_at": "2026-12-06T19:43:11+00:00",
+   "jobs_at_validation": 9,
+   "validation_evidence": "descriptions mention 'Speechmatics'"
+  },
+  {
+   "name": "Spotify",
+   "website": "https://spotify.com",
+   "ats_type": "lever",
+   "ats_slug": "spotify",
+   "tags": [
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "SE",
+   "notes": "Stockholm; relocation support",
+   "validated_at": "2026-12-06T19:43:12+00:00",
+   "jobs_at_validation": 110,
+   "validation_evidence": "descriptions mention 'Spotify'"
+  },
+  {
+   "name": "Stability AI",
+   "website": "https://stability.ai",
+   "ats_type": "greenhouse",
+   "ats_slug": "stabilityai",
+   "tags": [
+    "ai-native",
+    "ai-lab",
+    "uk"
+   ],
+   "hq_country": "GB",
+   "validated_at": "2026-12-06T19:43:14+00:00",
+   "jobs_at_validation": 5,
+   "validation_evidence": "board name 'Stability AI'"
+  },
+  {
+   "name": "Stripe",
+   "website": "https://stripe.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "stripe",
+   "tags": [
+    "fintech",
+    "infrastructure",
+    "relocation-known",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:15+00:00",
+   "jobs_at_validation": 750,
+   "validation_evidence": "board name 'Stripe'"
+  },
+  {
+   "name": "SumUp",
+   "website": "https://sumup.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "sumup",
+   "tags": [
+    "fintech",
+    "relocation-known",
+    "uk"
+   ],
+   "hq_country": "GB",
+   "validated_at": "2026-12-06T19:43:15+00:00",
+   "jobs_at_validation": 355,
+   "validation_evidence": "board name 'SumUp'"
+  },
+  {
+   "name": "Suno",
+   "website": "https://suno.com",
+   "ats_type": "ashby",
+   "ats_slug": "suno",
+   "tags": [
+    "ai-native",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:44:48+00:00",
+   "jobs_at_validation": 49,
+   "validation_evidence": "https://suno.com links to this board"
+  },
+  {
+   "name": "Supabase",
+   "website": "https://supabase.com",
+   "ats_type": "ashby",
+   "ats_slug": "supabase",
+   "tags": [
+    "devtools",
+    "remote-first",
+    "hires-in-asia",
+    "us"
+   ],
+   "hq_country": "US",
+   "notes": "Fully remote, hires worldwide",
+   "validated_at": "2026-12-06T19:43:13+00:00",
+   "jobs_at_validation": 83,
+   "validation_evidence": "descriptions mention 'Supabase'"
+  },
+  {
+   "name": "Supercell",
+   "website": "https://supercell.com",
+   "ats_type": "ashby",
+   "ats_slug": "supercell",
+   "tags": [
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "FI",
+   "validated_at": "2026-12-06T19:43:14+00:00",
+   "jobs_at_validation": 27,
+   "validation_evidence": "descriptions mention 'Supercell'"
+  },
+  {
+   "name": "Synthesia",
+   "website": "https://synthesia.io",
+   "ats_type": "ashby",
+   "ats_slug": "synthesia",
+   "tags": [
+    "ai-native",
+    "relocation-known",
+    "uk"
+   ],
+   "hq_country": "GB",
+   "notes": "AI video",
+   "validated_at": "2026-12-06T19:43:14+00:00",
+   "jobs_at_validation": 21,
+   "validation_evidence": "descriptions mention 'Synthesia'"
+  },
+  {
+   "name": "Tailscale",
+   "website": "https://tailscale.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "tailscale",
+   "tags": [
+    "infrastructure",
+    "remote-first",
+    "ca"
+   ],
+   "hq_country": "CA",
+   "validated_at": "2026-12-06T19:43:16+00:00",
+   "jobs_at_validation": 90,
+   "validation_evidence": "board name 'Tailscale'"
+  },
+  {
+   "name": "Tavily",
+   "website": "https://tavily.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "tavily",
+   "tags": [
+    "ai-native",
+    "llm-tooling",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:17+00:00",
+   "jobs_at_validation": 13,
+   "validation_evidence": "board name 'Tavily'"
+  },
+  {
+   "name": "Temporal",
+   "website": "https://temporal.io",
+   "ats_type": "ashby",
+   "ats_slug": "temporal",
+   "tags": [
+    "infrastructure",
+    "devtools",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:15+00:00",
+   "jobs_at_validation": 96,
+   "validation_evidence": "descriptions mention 'Temporal'"
+  },
+  {
+   "name": "Tenstorrent",
+   "website": "https://tenstorrent.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "tenstorrent",
+   "tags": [
+    "ai-native",
+    "infrastructure",
+    "ca"
+   ],
+   "hq_country": "CA",
+   "validated_at": "2026-12-06T19:43:17+00:00",
+   "jobs_at_validation": 140,
+   "validation_evidence": "board name 'Tenstorrent'"
+  },
+  {
+   "name": "Thinkific",
+   "website": "https://thinkific.com",
+   "ats_type": "ashby",
+   "ats_slug": "thinkific",
+   "tags": [
+    "enterprise-saas",
+    "ca"
+   ],
+   "hq_country": "CA",
+   "validated_at": "2026-12-06T19:43:15+00:00",
+   "jobs_at_validation": 3,
+   "validation_evidence": "descriptions mention 'Thinkific'"
+  },
+  {
+   "name": "Thought Machine",
+   "website": "https://thoughtmachine.net",
+   "ats_type": "ashby",
+   "ats_slug": "thought-machine",
+   "tags": [
+    "fintech",
+    "relocation-known",
+    "uk"
+   ],
+   "hq_country": "GB",
+   "validated_at": "2026-12-06T19:43:15+00:00",
+   "jobs_at_validation": 36,
+   "validation_evidence": "descriptions mention 'Thought Machine'"
+  },
+  {
+   "name": "Thunes",
+   "website": "https://thunes.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "thunes",
+   "tags": [
+    "fintech",
+    "sg"
+   ],
+   "hq_country": "SG",
+   "validated_at": "2026-12-06T19:43:18+00:00",
+   "jobs_at_validation": 39,
+   "validation_evidence": "board name 'Thunes'"
+  },
+  {
+   "name": "Tide",
+   "website": "https://tide.co",
+   "ats_type": "greenhouse",
+   "ats_slug": "tide",
+   "tags": [
+    "fintech",
+    "hires-in-asia",
+    "uk"
+   ],
+   "hq_country": "GB",
+   "validated_at": "2026-12-06T19:44:49+00:00",
+   "jobs_at_validation": 96,
+   "validation_evidence": "board name 'Careers at Tide'"
+  },
+  {
+   "name": "Tines",
+   "website": "https://tines.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "tines",
+   "tags": [
+    "automation",
+    "enterprise-saas",
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "IE",
+   "notes": "Dublin",
+   "validated_at": "2026-12-06T19:43:18+00:00",
+   "jobs_at_validation": 34,
+   "validation_evidence": "board name 'Tines'"
+  },
+  {
+   "name": "Together AI",
+   "website": "https://together.ai",
+   "ats_type": "greenhouse",
+   "ats_slug": "togetherai",
+   "tags": [
+    "ai-native",
+    "infrastructure",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:19+00:00",
+   "jobs_at_validation": 82,
+   "validation_evidence": "board name 'Together AI'"
+  },
+  {
+   "name": "Toloka",
+   "website": "https://toloka.ai",
+   "ats_type": "greenhouse",
+   "ats_slug": "toloka",
+   "tags": [
+    "ai-native",
+    "data",
+    "eu"
+   ],
+   "hq_country": "NL",
+   "validated_at": "2026-12-06T19:43:20+00:00",
+   "jobs_at_validation": 13,
+   "validation_evidence": "board name 'Toloka'"
+  },
+  {
+   "name": "Too Good To Go",
+   "website": "https://toogoodtogo.com",
+   "ats_type": "ashby",
+   "ats_slug": "toogoodtogo",
+   "tags": [
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "DK",
+   "validated_at": "2026-12-06T19:43:17+00:00",
+   "jobs_at_validation": 55,
+   "validation_evidence": "descriptions mention 'Too Good To Go'"
+  },
+  {
+   "name": "Toptal",
+   "website": "https://toptal.com",
+   "ats_type": "lever",
+   "ats_slug": "toptal",
+   "tags": [
+    "remote-first",
+    "hires-in-asia",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:19+00:00",
+   "jobs_at_validation": 24,
+   "validation_evidence": "descriptions mention 'Toptal'"
+  },
+  {
+   "name": "Tractable",
+   "website": "https://tractable.ai",
+   "ats_type": "ashby",
+   "ats_slug": "tractable",
+   "tags": [
+    "ai-native",
+    "relocation-known",
+    "uk"
+   ],
+   "hq_country": "GB",
+   "validated_at": "2026-12-06T19:43:18+00:00",
+   "jobs_at_validation": 2,
+   "validation_evidence": "descriptions mention 'Tractable'"
+  },
+  {
+   "name": "Trivago",
+   "website": "https://trivago.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "trivago",
+   "tags": [
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "DE",
+   "validated_at": "2026-12-06T19:43:21+00:00",
+   "jobs_at_validation": 18,
+   "validation_evidence": "board name 'trivago'"
+  },
+  {
+   "name": "Truecaller",
+   "website": "https://truecaller.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "truecaller",
+   "tags": [
+    "hires-in-asia",
+    "eu"
+   ],
+   "hq_country": "SE",
+   "validated_at": "2026-12-06T19:43:21+00:00",
+   "jobs_at_validation": 32,
+   "validation_evidence": "board name 'Truecaller'"
+  },
+  {
+   "name": "Trustpilot",
+   "website": "https://trustpilot.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "trustpilot",
+   "tags": [
+    "enterprise-saas",
+    "eu"
+   ],
+   "hq_country": "DK",
+   "validated_at": "2026-12-06T19:43:22+00:00",
+   "jobs_at_validation": 48,
+   "validation_evidence": "board name 'Trustpilot '"
+  },
+  {
+   "name": "Turing",
+   "website": "https://turing.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "turing",
+   "tags": [
+    "ai-native",
+    "remote-first",
+    "hires-in-asia",
+    "us"
+   ],
+   "hq_country": "US",
+   "notes": "Hires remote engineers globally",
+   "validated_at": "2026-12-06T19:43:22+00:00",
+   "jobs_at_validation": 31,
+   "validation_evidence": "board name 'Turing'"
+  },
+  {
+   "name": "Twilio",
+   "website": "https://twilio.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "twilio",
+   "tags": [
+    "infrastructure",
+    "remote-first",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:22+00:00",
+   "jobs_at_validation": 103,
+   "validation_evidence": "board name 'Twilio'"
+  },
+  {
+   "name": "Typeface",
+   "website": "https://typeface.ai",
+   "ats_type": "greenhouse",
+   "ats_slug": "typeface",
+   "tags": [
+    "ai-native",
+    "enterprise-saas",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:23+00:00",
+   "jobs_at_validation": 16,
+   "validation_evidence": "board name 'Typeface'"
+  },
+  {
+   "name": "Typeform",
+   "website": "https://typeform.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "typeform",
+   "tags": [
+    "enterprise-saas",
+    "eu"
+   ],
+   "hq_country": "ES",
+   "validated_at": "2026-12-06T19:43:24+00:00",
+   "jobs_at_validation": 6,
+   "validation_evidence": "board name 'Typeform'"
+  },
+  {
+   "name": "UiPath",
+   "website": "https://uipath.com",
+   "ats_type": "ashby",
+   "ats_slug": "uipath",
+   "tags": [
+    "ai-native",
+    "automation",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:21+00:00",
+   "jobs_at_validation": 109,
+   "validation_evidence": "descriptions mention 'UiPath'"
+  },
+  {
+   "name": "Unstructured",
+   "website": "https://unstructured.io",
+   "ats_type": "ashby",
+   "ats_slug": "unstructured",
+   "tags": [
+    "ai-native",
+    "llm-tooling",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:22+00:00",
+   "jobs_at_validation": 4,
+   "validation_evidence": "descriptions mention 'Unstructured'"
+  },
+  {
+   "name": "Vanta",
+   "website": "https://vanta.com",
+   "ats_type": "ashby",
+   "ats_slug": "vanta",
+   "tags": [
+    "enterprise-saas",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:22+00:00",
+   "jobs_at_validation": 56,
+   "validation_evidence": "descriptions mention vanta.com"
+  },
+  {
+   "name": "Vapi",
+   "website": "https://vapi.ai",
+   "ats_type": "ashby",
+   "ats_slug": "vapi",
+   "tags": [
+    "ai-native",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:22+00:00",
+   "jobs_at_validation": 5,
+   "validation_evidence": "descriptions mention vapi.ai"
+  },
+  {
+   "name": "Vectara",
+   "website": "https://vectara.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "vectara",
+   "tags": [
+    "ai-native",
+    "llm-tooling",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:24+00:00",
+   "jobs_at_validation": 5,
+   "validation_evidence": "board name 'Vectara'"
+  },
+  {
+   "name": "Vercel",
+   "website": "https://vercel.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "vercel",
+   "tags": [
+    "devtools",
+    "remote-first",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:24+00:00",
+   "jobs_at_validation": 81,
+   "validation_evidence": "board name 'Vercel'"
+  },
+  {
+   "name": "Veriff",
+   "website": "https://veriff.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "veriff",
+   "tags": [
+    "ai-native",
+    "enterprise-saas",
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "EE",
+   "validated_at": "2026-12-06T19:43:24+00:00",
+   "jobs_at_validation": 9,
+   "validation_evidence": "board name 'Veriff'"
+  },
+  {
+   "name": "Waabi",
+   "website": "https://waabi.ai",
+   "ats_type": "lever",
+   "ats_slug": "waabi",
+   "tags": [
+    "ai-native",
+    "ca"
+   ],
+   "hq_country": "CA",
+   "validated_at": "2026-12-06T19:43:23+00:00",
+   "jobs_at_validation": 73,
+   "validation_evidence": "descriptions mention waabi.ai"
+  },
+  {
+   "name": "Wayflyer",
+   "website": "https://wayflyer.com",
+   "ats_type": "ashby",
+   "ats_slug": "wayflyer",
+   "tags": [
+    "fintech",
+    "eu"
+   ],
+   "hq_country": "IE",
+   "validated_at": "2026-12-06T19:43:23+00:00",
+   "jobs_at_validation": 13,
+   "validation_evidence": "descriptions mention 'Wayflyer'"
+  },
+  {
+   "name": "Wealthsimple",
+   "website": "https://wealthsimple.com",
+   "ats_type": "ashby",
+   "ats_slug": "wealthsimple",
+   "tags": [
+    "fintech",
+    "ca"
+   ],
+   "hq_country": "CA",
+   "validated_at": "2026-12-06T19:43:24+00:00",
+   "jobs_at_validation": 31,
+   "validation_evidence": "descriptions mention 'Wealthsimple'"
+  },
+  {
+   "name": "Weaviate",
+   "website": "https://weaviate.io",
+   "ats_type": "ashby",
+   "ats_slug": "weaviate",
+   "tags": [
+    "ai-native",
+    "infrastructure",
+    "remote-first",
+    "eu"
+   ],
+   "hq_country": "NL",
+   "notes": "Vector database, remote-first",
+   "validated_at": "2026-12-06T19:43:24+00:00",
+   "jobs_at_validation": 2,
+   "validation_evidence": "descriptions mention weaviate.io"
+  },
+  {
+   "name": "Webflow",
+   "website": "https://webflow.com",
+   "ats_type": "ashby",
+   "ats_slug": "webflow",
+   "tags": [
+    "enterprise-saas",
+    "remote-first",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:24+00:00",
+   "jobs_at_validation": 31,
+   "validation_evidence": "descriptions mention 'Webflow'"
+  },
+  {
+   "name": "Wikimedia Foundation",
+   "website": "https://wikimediafoundation.org",
+   "ats_type": "greenhouse",
+   "ats_slug": "wikimedia",
+   "tags": [
+    "remote-first",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:25+00:00",
+   "jobs_at_validation": 15,
+   "validation_evidence": "board name 'Wikimedia Foundation'"
+  },
+  {
+   "name": "Wolt",
+   "website": "https://wolt.com",
+   "ats_type": "greenhouse",
+   "ats_slug": "wolt",
+   "tags": [
+    "relocation-known",
+    "eu"
+   ],
+   "hq_country": "FI",
+   "validated_at": "2026-12-06T19:44:54+00:00",
+   "jobs_at_validation": 200,
+   "validation_evidence": "board name 'Wolt - English'"
+  },
+  {
+   "name": "WorkOS",
+   "website": "https://workos.com",
+   "ats_type": "ashby",
+   "ats_slug": "workos",
+   "tags": [
+    "devtools",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:24+00:00",
+   "jobs_at_validation": 26,
+   "validation_evidence": "descriptions mention 'WorkOS'"
+  },
+  {
+   "name": "Writer",
+   "website": "https://writer.com",
+   "ats_type": "ashby",
+   "ats_slug": "writer",
+   "tags": [
+    "ai-native",
+    "enterprise-saas",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:24+00:00",
+   "jobs_at_validation": 47,
+   "validation_evidence": "descriptions mention 'Writer'"
+  },
+  {
+   "name": "Zapier",
+   "website": "https://zapier.com",
+   "ats_type": "ashby",
+   "ats_slug": "zapier",
+   "tags": [
+    "automation",
+    "remote-first",
+    "us"
+   ],
+   "hq_country": "US",
+   "notes": "All-remote",
+   "validated_at": "2026-12-06T19:43:25+00:00",
+   "jobs_at_validation": 6,
+   "validation_evidence": "descriptions mention zapier.com"
+  },
+  {
+   "name": "Zilliz",
+   "website": "https://zilliz.com",
+   "ats_type": "lever",
+   "ats_slug": "zilliz",
+   "tags": [
+    "ai-native",
+    "infrastructure",
+    "us"
+   ],
+   "hq_country": "US",
+   "validated_at": "2026-12-06T19:43:25+00:00",
+   "jobs_at_validation": 12,
+   "validation_evidence": "descriptions mention 'Zilliz'"
+  },
+  {
+   "name": "Zopa",
+   "website": "https://zopa.com",
+   "ats_type": "lever",
+   "ats_slug": "zopa",
+   "tags": [
+    "fintech",
+    "uk"
+   ],
+   "hq_country": "GB",
+   "validated_at": "2026-12-06T19:43:25+00:00",
+   "jobs_at_validation": 32,
+   "validation_evidence": "descriptions mention zopa.com"
+  }
+ ]
+}
