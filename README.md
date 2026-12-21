@@ -6,6 +6,13 @@ companies and the people who hire, prepares a tailored CV, cover letter and form
 and keeps the whole pipeline moving. It works on its own and stops only for the decisions that are yours:
 **nothing is submitted or sent without your approval.**
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-3776AB.svg)
+![React 19](https://img.shields.io/badge/react-19-61DAFB.svg)
+![Runs on Claude Code](https://img.shields.io/badge/LLM-Claude%20Code%20subscription-D97757.svg)
+
+![Atlas Apply overview: jobs discovered, relocation roles, applications awaiting approval, discovery chart](docs/screenshots/01-overview.png)
+
 - **Design decisions:** [DECISIONS.md](DECISIONS.md).
   **Architecture:** [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). **REST API:** [docs/API.md](docs/API.md).
 
@@ -55,6 +62,17 @@ producing filler.
 | Gmail IMAP + SMTP (app password) | `.env` or Settings → Integrations | LinkedIn / Indeed / Wellfound / Otta via your own job-alert emails; reply detection; sending approved follow-ups |
 | Telegram bot | Settings → Integrations | push notifications (approval needed, interview, offer, CAPTCHA) |
 | Hunter.io | Settings → Integrations | email pattern lookup; results are labelled *inferred* and never auto-sent |
+
+## Screenshots
+
+The screenshots come from a demo instance seeded with the fictional example candidate and invented companies.
+
+| | |
+|---|---|
+| ![Relocation list with sponsorship status and sponsor-register badges](docs/screenshots/02-relocation.png) | ![Job page explaining the match score with evidence](docs/screenshots/03-job.png) |
+| **Every role checked for visa sponsorship**: read from the posting and cross-checked against public sponsor registers. | **Know why a job fits**: matched skills, gaps and eligibility, quoted from the posting and your CV. |
+| ![Tailored CV next to the list of changes and their reasons](docs/screenshots/04-tailored-cv.png) | ![Approval Center with the application queue and readiness checklist](docs/screenshots/05-approvals.png) |
+| **A tailored CV with every change explained**: selected and reordered from your real experience, never invented. | **Nothing is sent until you approve it**: CV, cover letter, answers and a readiness check in one place. |
 
 ## How it works
 
@@ -142,3 +160,8 @@ frontend/        Vite + React dashboard
 scripts/         setup · dev · run · pg-local · backup
 data/            your data (git-ignored): CV versions, documents, database, browser profile, logs, backups
 ```
+
+## License
+
+[MIT](LICENSE) © 2026 Abdul Rafay. Atlas Apply is provided as is. You're responsible for how you use it and for
+following the terms of the job sites and employers it contacts on your behalf.
