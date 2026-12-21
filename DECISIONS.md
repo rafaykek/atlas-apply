@@ -88,7 +88,10 @@ LinkedIn, Indeed, Wellfound and Otta are not scraped, because their terms prohib
 - Argon2id password hashing and an account lockout after repeated failures.
 - CSRF protection via a required custom header on state-changing requests.
 - Roles: `owner` and `viewer` (read-only).
-- Optional `SETUP_TOKEN` for first-run account creation on exposed hosts.
+- First-run account creation needs `SETUP_TOKEN` unless the request comes straight from a browser on the same
+  computer (loopback peer, loopback Host, no proxy headers), so an exposed instance can't be claimed by its first visitor.
+- Outbound fetches and browser navigations only reach public internet addresses (`app/core/netguard.py`);
+  links in job posts can't reach this computer, the local network or cloud metadata endpoints.
 - Security headers and a strict CSP for the SPA.
 
 ### ADR-016 — Documents rendered from structured data
