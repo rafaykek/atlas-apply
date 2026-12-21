@@ -6,7 +6,7 @@ defaults, a reusable answer bank and outstanding confirmations.
 
 Provenance values (``source``):
 * ``cv:v<N>``        — stated on master CV version N
-* ``user_brief``     — stated by the user in the project brief (2026-12-06)
+* ``user_brief``     — stated by the user directly (setup brief or profile import)
 * ``user_confirmed`` — answered/confirmed by the user in the dashboard
 Nothing else is allowed into the knowledge base; agents may only rephrase/select these facts.
 """
