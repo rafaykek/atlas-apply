@@ -186,6 +186,10 @@ class BrowserSession:
             raise BrowserUnavailable(f"browser failed to start: {message.splitlines()[0][:300]}") from exc
         self.context.set_default_timeout(DEFAULT_TIMEOUT_MS)
         self.context.set_default_navigation_timeout(NAVIGATION_TIMEOUT_MS)
+        if not settings.allow_private_network:
+            # SSRF guard: a posting's page (or a redirect from it) must not open this computer or the local
+            # network. Only navigations are checked; page sub-resources are left to Chromium's own rules.
+            self.context.route("**/*", _guard_navigation)
         pages = list(self.context.pages)
         self.page = pages[0] if pages else self.context.new_page()
         if self.park_on_start:
@@ -310,6 +314,19 @@ def capture(page: Any, application_id: int | str | None, label: str, *, frame: A
     except Exception as exc:  # noqa: BLE001
         log.warning("html snapshot failed (%s): %s", label, exc)
     return out
+
+
+def _guard_navigation(route: Any) -> None:
+    from app.core.netguard import blocked_reason
+
+    request = route.request
+    if request.is_navigation_request():
+        reason = blocked_reason(request.url)
+        if reason:
+            log.warning("blocked browser navigation to %s: %s", request.url, reason)
+            route.abort("blockedbyclient")
+            return
+    route.fallback()
 
 
 # --- one-time sign-in helper -----------------------------------------------------------------

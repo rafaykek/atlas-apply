@@ -55,6 +55,22 @@ class RobotsDisallowed(HttpError):
     pass
 
 
+class BlockedDestination(HttpError):
+    """The URL (or a redirect hop) points at this computer, the local network or a non-http scheme."""
+
+
+def _guard_request(request: httpx.Request) -> None:
+    """httpx request hook: runs before every request, including each redirect hop."""
+    from app.core.netguard import blocked_reason
+
+    reason = blocked_reason(str(request.url))
+    if reason:
+        raise BlockedDestination(f"Blocked request to {request.url.host}: {reason}")
+
+
+GUARD_HOOKS = {"request": [_guard_request]}
+
+
 def _tls_context() -> ssl.SSLContext | bool:
     """Verify TLS against the operating system's trust store (macOS Keychain / Linux CA bundle) when the
     ``truststore`` package is available — some sites (e.g. ecb.europa.eu) chain to CAs missing from certifi.
@@ -76,6 +92,7 @@ class PoliteHttp:
             timeout=httpx.Timeout(30.0, connect=10.0),
             follow_redirects=True,
             limits=httpx.Limits(max_connections=40, max_keepalive_connections=20),
+            event_hooks=GUARD_HOOKS,
         )
         self._lock = threading.Lock()
         self._next_allowed: dict[str, float] = {}

@@ -100,7 +100,10 @@ def _fetch_ecb() -> bytes:
         log.warning("ECB certificate chain not verifiable with the bundled CA set; retrying with the OS trust store")
         ctx = truststore.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
         headers = {"User-Agent": http.client.headers.get("User-Agent", "Atlas Apply")}
-        with httpx.Client(verify=ctx, timeout=30.0, headers=headers, follow_redirects=True) as client:
+        from app.core.http import GUARD_HOOKS
+
+        with httpx.Client(verify=ctx, timeout=30.0, headers=headers, follow_redirects=True,
+                          event_hooks=GUARD_HOOKS) as client:
             resp = client.get(ECB_URL)
             resp.raise_for_status()
             return resp.content

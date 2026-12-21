@@ -42,6 +42,16 @@ def _isolated_db(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Iterator[No
     monkeypatch.setattr("app.llm.client._profile_available", lambda: False)
     # Never reach the developer's real Claude Code (it would use their sign-in and plan usage).
     monkeypatch.setattr("app.llm.claude_code.find_cli", lambda: None)
+    # The SSRF guard resolves host names; offline tests must not depend on real DNS (some made-up test domains
+    # really resolve to 127.0.0.1). Every name resolves to a public address (example.com's) unless a test says
+    # otherwise; IP literals and local names are still checked as written.
+    import socket
+
+    from app.core import netguard
+
+    netguard.clear_cache()
+    monkeypatch.setattr(netguard, "_getaddrinfo", lambda host, port, *a, **k: [
+        (socket.AF_INET, socket.SOCK_STREAM, 6, "", ("93.184.215.14", port))])
     from app.config import reset_settings_cache
     from app.db import init_db, reset_engine
 

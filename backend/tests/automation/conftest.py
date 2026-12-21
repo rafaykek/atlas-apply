@@ -33,6 +33,7 @@ def _browser_env(_isolated_db: None, tmp_path: Path, monkeypatch: pytest.MonkeyP
     monkeypatch.setenv("BROWSER_PROFILE_DIR", str(tmp_path / "browser-profile"))
     monkeypatch.setenv("BROWSER_HEADLESS", "true")
     monkeypatch.setenv("ATLAS_NO_DISPLAY", "1")  # no visible windows: hand-offs use the live view only
+    monkeypatch.setenv("ALLOW_PRIVATE_NETWORK", "true")  # the mock ATS runs on 127.0.0.1
     from app.config import reset_settings_cache
 
     reset_settings_cache()

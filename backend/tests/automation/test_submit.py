@@ -338,3 +338,14 @@ def test_listing_page_or_newsletter_form_is_never_submitted(db) -> None:
         assert out == {"status": "needs_human", "reason": "not_an_application_form"}
         db.expire_all()
         assert db.get(Application, app_id).status == "needs_human"
+
+
+def test_browser_refuses_navigation_to_local_addresses(ats, monkeypatch: pytest.MonkeyPatch) -> None:
+    """With the SSRF guard on, the automation browser can't open this computer, even via a redirect."""
+    from app.automation.browser import BrowserSession
+    from app.config import reset_settings_cache
+
+    monkeypatch.setenv("ALLOW_PRIVATE_NETWORK", "false")
+    reset_settings_cache()
+    with BrowserSession(persistent=False, headless=True) as bs, pytest.raises(Exception, match="ERR_BLOCKED_BY_CLIENT"):
+        bs.page.goto(ats.url("/greenhouse/job"))

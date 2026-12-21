@@ -89,6 +89,10 @@ class Settings(BaseSettings):
     # Safety switch: when true, the application agent fills forms but never clicks the final submit.
     submission_dry_run: bool = False
 
+    # SSRF guard: links from job posts, pages and emails may only reach public internet addresses. Turn on only
+    # to fetch from your own network on purpose (the offline tests do this for their local mock ATS).
+    allow_private_network: bool = False
+
     http_user_agent: str = "Mozilla/5.0 (compatible; AtlasApply/0.1; personal job search assistant)"
 
     def model_post_init(self, __context) -> None:  # noqa: D401
