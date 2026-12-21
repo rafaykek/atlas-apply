@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{ basics.name }} — {{ doc_title }}</title>
+<meta name="author" content="{{ basics.name }}">
+<style>
+{% include "_styles.css.j2" %}
+</style>
+</head>
+<body class="letter theme-{{ theme }} density-{{ density }}">
+<header class="masthead">
+  <h1 class="name">{{ basics.name }}</h1>
+  {%- if basics.headline %}
+  <p class="headline">{{ basics.headline }}</p>
+  {%- endif %}
+  <p class="contact" data-fit-mm="{{ d.content_mm }}">
+    {%- for item in contact -%}
+    {%- if not loop.first %}<span class="sep"> | </span>{% endif -%}
+    {%- if item.href %}<a href="{{ item.href }}">{{ item.text }}</a>{% else %}<span>{{ item.text }}</span>{% endif -%}
+    {%- endfor -%}
+  </p>
+</header>
+{%- if letter.is_letter %}
+<div class="meta">
+  {%- if letter.date %}<p class="date">{{ letter.date }}</p>{% endif %}
+  {%- for line in letter.recipient %}
+  <p class="recipient">{{ line }}</p>
+  {%- endfor %}
+  {%- if letter.subject %}<p class="subject">{{ letter.subject }}</p>{% endif %}
+</div>
+{%- if letter.salutation %}<p class="salutation">{{ letter.salutation }}</p>{% endif %}
+{%- else %}
+{%- if letter.title %}<h2>{{ letter.title | upper }}</h2>{% endif %}
+{%- if letter.subject %}<p class="subject">{{ letter.subject }}</p>{% endif %}
+{%- endif %}
+<div class="body">
+  {%- for para in letter.paragraphs %}
+  <p>{{ para }}</p>
+  {%- endfor %}
+</div>
+{%- if letter.qa %}
+<div class="qa">
+  {%- for item in letter.qa %}
+  <p class="q">{{ item.question }}</p>
+  <p class="a">{{ item.answer }}</p>
+  {%- endfor %}
+</div>
+{%- endif %}
+{%- if letter.closing %}
+<p class="closing">{{ letter.closing }}</p>
+<p class="signature">{{ letter.signature or basics.name }}</p>
+{%- endif %}
+</body>
+</html>

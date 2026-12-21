@@ -1,0 +1,73 @@
+{#- Shared print stylesheet for CVs and letters. Single column, real text, system fonts only (no web
+fonts, images or tables), so the PDF stays ATS-parseable. Variables: theme, density, d (the density's
+values from render.DENSITIES — the same design at different spacing). -#}
+{%- set compact = density == "compact" -%}
+@page {
+  size: A4;
+  margin: {{ d.margin_css }};
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: Helvetica, "Helvetica Neue", Arial, "Liberation Sans", "Nimbus Sans", "DejaVu Sans", sans-serif;
+  font-size: {{ d.font }};
+  line-height: {{ d.line }};
+  color: #141414;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+  hyphens: manual;
+  font-kerning: normal;
+}
+a { color: {{ "#1d4f91" }}; text-decoration: none; }
+p { margin: 0; }
+.masthead { margin: 0 0 {{ d.masthead_gap }}; }
+.name {
+  font-size: {{ d.name }};
+  font-weight: 700;
+  letter-spacing: -0.25pt;
+  line-height: 1.08;
+  margin: 0;
+  color: {{ "#0f2747" if theme == "modern" else "#111" }};
+}
+.headline { font-size: {{ d.headline }}; font-weight: 700; margin: 2.5pt 0 0; color: #1c1c1c; }
+.contact { font-size: {{ d.contact }}; margin: {{ d.contact_gap }} 0 0; color: #222; }
+.contact .sep { color: #8a8a8a; padding: 0 1pt; }
+section { margin-top: {{ d.section_gap }}; }
+h2 {
+  font-size: {{ d.h2 }};
+  font-weight: 700;
+  letter-spacing: 0.55pt;
+  margin: 0 0 {{ d.h2_gap }};
+  padding-bottom: 1.5pt;
+  border-bottom: 0.8pt solid {{ "#1d4f91" if theme == "modern" else "#1a1a1a" }};
+  color: {{ "#1d4f91" if theme == "modern" else "#111" }};
+  break-after: avoid;
+  page-break-after: avoid;
+}
+/* A long role may continue on the next page between bullets; its title never ends a page alone. */
+.entry { margin-top: {{ d.entry_gap }}; }
+.entry-head, .entry-sub { break-after: avoid; page-break-after: avoid; }
+h2 + .entry { margin-top: 0; }
+.entry-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12pt; }
+.entry-title { font-weight: 700; font-size: {{ d.entry_title }}; }
+.entry-date { font-style: italic; font-size: {{ d.entry_date }}; white-space: nowrap; color: #262626; padding-right: 1.5pt; }
+.entry-sub { font-style: italic; color: #262626; margin-top: 0.4pt; }
+ul { margin: {{ d.ul_gap }} 0 0; padding-left: 12pt; }
+li { margin: {{ d.li_gap }} 0; padding-left: 1.5pt; break-inside: avoid; page-break-inside: avoid; }
+li::marker { font-size: 0.85em; color: #333; }
+.skills ul, .certs ul { margin-top: 0; }
+.certs li .entry-head { gap: 8pt; }
+.summary p { text-align: left; }
+/* letters */
+.letter { font-size: {{ "10pt" if compact else "10.5pt" }}; line-height: 1.45; }
+.letter .meta { margin-top: 12pt; }
+.letter .meta p { margin: 0; }
+.letter .date { margin-bottom: 9pt; }
+.letter .subject { font-weight: 700; margin-top: 10pt; }
+.letter .salutation { margin-top: 12pt; }
+.letter .body p { margin-top: 8pt; }
+.letter .closing { margin-top: 12pt; }
+.letter .signature { margin-top: 3pt; font-weight: 700; }
+.letter h2 { margin-top: 12pt; }
+.qa .q { font-weight: 700; margin-top: 9pt; }
+.qa .a { margin-top: 2pt; }

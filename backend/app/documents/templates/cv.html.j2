@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{ cv.basics.name }} — CV</title>
+<meta name="author" content="{{ cv.basics.name }}">
+<meta name="description" content="Curriculum vitae of {{ cv.basics.name }}{% if cv.basics.headline %}, {{ cv.basics.headline }}{% endif %}">
+<style>
+{% include "_styles.css.j2" %}
+</style>
+</head>
+<body class="cv theme-{{ theme }} density-{{ density }}">
+<header class="masthead">
+  <h1 class="name">{{ cv.basics.name }}</h1>
+  {%- if cv.basics.headline %}
+  <p class="headline">{{ cv.basics.headline }}</p>
+  {%- endif %}
+  <p class="contact" data-fit-mm="{{ d.content_mm }}">
+    {%- for item in contact -%}
+    {%- if not loop.first %}<span class="sep"> | </span>{% endif -%}
+    {%- if item.href %}<a href="{{ item.href }}">{{ item.text }}</a>{% else %}<span>{{ item.text }}</span>{% endif -%}
+    {%- endfor -%}
+  </p>
+</header>
+{%- for key in sections %}
+{%- if key == "summary" and cv.summary %}
+<section class="summary">
+  <h2>SUMMARY</h2>
+  <p>{{ cv.summary }}</p>
+</section>
+{%- elif key == "skills" and cv.skills %}
+<section class="skills">
+  <h2>TECHNICAL SKILLS</h2>
+  <ul>
+    {%- for group in cv.skills if group.skills %}
+    <li><strong>{{ group.name }}:</strong> {{ group.skills | join(", ") }}</li>
+    {%- endfor %}
+  </ul>
+</section>
+{%- elif key == "experience" and cv.experience %}
+<section class="experience">
+  <h2>EXPERIENCE</h2>
+  {%- for e in cv.experience %}
+  <div class="entry">
+    <div class="entry-head"><span class="entry-title">{{ e.title }}</span><span class="entry-date">{{ fmt_range(e.start, e.end) }}</span></div>
+    <div class="entry-sub">{{ e.company }}{% if e.location %}, {{ e.location }}{% endif %}{% if employment_label(e.employment_type) %} · {{ employment_label(e.employment_type) }}{% endif %}</div>
+    {%- if e.highlights %}
+    <ul>
+      {%- for h in e.highlights %}
+      <li>{{ h.text }}</li>
+      {%- endfor %}
+    </ul>
+    {%- endif %}
+  </div>
+  {%- endfor %}
+</section>
+{%- elif key == "projects" and cv.projects %}
+<section class="projects">
+  <h2>PROJECTS</h2>
+  {%- for p in cv.projects %}
+  <div class="entry">
+    <div class="entry-head"><span class="entry-title">{{ p.name }}</span>{% if p.url %}<span class="entry-date"><a href="{{ p.url }}">{{ display_url(p.url) }}</a></span>{% endif %}</div>
+    {%- if p.highlights %}
+    <ul>
+      {%- for h in p.highlights %}
+      <li>{{ h.text }}</li>
+      {%- endfor %}
+    </ul>
+    {%- endif %}
+  </div>
+  {%- endfor %}
+</section>
+{%- elif key == "education" and cv.education %}
+<section class="education">
+  <h2>EDUCATION</h2>
+  {%- for ed in cv.education %}
+  <div class="entry">
+    <div class="entry-head"><span class="entry-title">{{ ed.degree }}</span><span class="entry-date">{{ education_dates(ed) }}</span></div>
+    <div class="entry-sub">{{ ed.institution }}{% if ed.location %}, {{ ed.location }}{% endif %}</div>
+    {%- set detail = education_detail(ed) %}
+    {%- if detail or ed.highlights %}
+    <ul>
+      {%- if detail %}
+      <li>{% if detail.startswith("Honors:") %}<strong>Honors:</strong>{{ detail[7:] }}{% else %}{{ detail }}{% endif %}</li>
+      {%- endif %}
+      {%- for h in ed.highlights %}
+      <li>{{ h.text }}</li>
+      {%- endfor %}
+    </ul>
+    {%- endif %}
+  </div>
+  {%- endfor %}
+</section>
+{%- elif key == "certifications" and cv.certifications %}
+<section class="certs">
+  <h2>CERTIFICATIONS</h2>
+  <ul>
+    {%- for c in cv.certifications %}
+    <li><div class="entry-head"><span>{{ cert_line(c) }}</span><span class="entry-date">{{ cert_date(c) }}</span></div></li>
+    {%- endfor %}
+  </ul>
+</section>
+{%- endif %}
+{%- endfor %}
+</body>
+</html>
